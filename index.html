@@ -1,358 +1,303 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <title>Mohammed Shafayet Muhtasim Chowdhury — Software Engineer & AI Researcher</title>
-  <meta name="description" content="Mohammed Shafayet Muhtasim Chowdhury is a software engineer and AI researcher working across computer vision, deep learning, and full-stack software development.">
-  <meta name="author" content="Mohammed Shafayet Muhtasim Chowdhury">
-  <link rel="canonical" href="https://sha-fayet.github.io/">
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="Mohammed Shafayet Muhtasim Chowdhury">
-  <meta property="og:description" content="Software engineer and AI researcher exploring computer vision, deep learning, and useful software systems.">
-  <meta property="og:url" content="https://sha-fayet.github.io/">
-  <meta property="og:image" content="https://sha-fayet.github.io/assets/social-card.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#f5f4ef">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <script>
-    (() => {
-      try {
-        const stored = localStorage.getItem('portfolio-theme');
-        if (stored === 'dark' || stored === 'light') document.documentElement.dataset.theme = stored;
-      } catch (_) {}
-    })();
-  </script>
-  <link rel="stylesheet" href="assets/styles.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Mohammed Shafayet Muhtasim Chowdhury",
-    "url": "https://sha-fayet.github.io/",
-    "jobTitle": "Software Engineer and AI Researcher",
-    "image": "https://sha-fayet.github.io/assets/portrait.webp",
-    "email": "mailto:shafayet.shadab@gmail.com",
-    "address": {"@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD"},
-    "alumniOf": {"@type": "CollegeOrUniversity", "name": "BRAC University"},
-    "knowsAbout": ["Software engineering", "Computer vision", "Deep learning", "Image processing", "Machine learning"],
-    "sameAs": [
-      "https://github.com/SHA-fayet",
-      "https://www.linkedin.com/in/shafayet-muhtasim-36574b301",
-      "https://zenodo.org/records/20390925"
-    ]
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohammed Shafayet Muhtasim Chowdhury | Software Engineer and AI Researcher</title>
+<meta name="description" content="Mohammed Shafayet Muhtasim Chowdhury: software engineer and AI researcher in Dhaka. Graduated with Distinction from BRAC University and seeking a PhD in computer vision and deep learning.">
+<link rel="canonical" href="https://sha-fayet.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Mohammed Shafayet Muhtasim Chowdhury">
+<meta property="og:description" content="Software engineer and AI researcher seeking a PhD in computer vision and deep learning.">
+<meta property="og:url" content="https://sha-fayet.github.io/">
+<meta property="og:image" content="https://sha-fayet.github.io/assets/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mohammed Shafayet Muhtasim Chowdhury","url":"https://sha-fayet.github.io/","jobTitle":"Software engineer and AI researcher","image":"https://sha-fayet.github.io/assets/portrait.webp","email":"mailto:shafayet.shadab@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"alumniOf":{"@type":"CollegeOrUniversity","name":"BRAC University"},"knowsAbout":["Computer vision","Deep learning","Software engineering"],"sameAs":["https://github.com/SHA-fayet","https://www.linkedin.com/in/shafayet-muhtasim-36574b301"]}</script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="reading-progress" aria-hidden="true"><span></span></div>
-
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="Shafayet Chowdhury — home">
-        <span class="brand-mark">SC<span></span></span>
-        <span class="brand-copy">Shafayet Chowdhury<small>ENGINEERING · RESEARCH</small></span>
-      </a>
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#expertise">Expertise</a>
-        <a href="#work">Work</a>
-        <a href="#research">Research</a>
-        <a href="#journey">Journey</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">
-          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
-          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"></path></svg>
-        </button>
-        <a class="header-cta" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
-        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span><span class="sr-only">Open menu</span></button>
-      </div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#home" aria-label="Mohammed Shafayet Muhtasim Chowdhury, back to top"><span class="mark" aria-hidden="true">SC</span><span class="brand-name">Shafayet Chowdhury</span></a>
+    <nav id="nav" aria-label="Main"><ul><li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#projects">Projects</a></li><li><a href="#research">Research</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+    <div class="tools">
+      <button type="button" id="theme" aria-label="Switch colour theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z"/></svg></button>
+      <button type="button" id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main id="main">
-    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> SOFTWARE ENGINEERING <span class="eyebrow-dot">/</span> AI RESEARCH</p>
-          <h1 id="hero-title">Mohammed Shafayet <em>Muhtasim Chowdhury.</em></h1>
-          <p class="hero-role">Software Engineer <span>+</span> AI Researcher</p>
-          <p class="hero-statement">I research how machines see, and build the software that puts it to use.</p>
-          <p class="hero-description">A Computer Science and Engineering graduate from BRAC University, working across computer vision, deep learning, and full-stack development. I enjoy turning difficult technical questions into systems people can actually use.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
-            <a class="button button-secondary" href="assets/Shafayet-Chowdhury-Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
-          </div>
-          <div class="hero-socials" aria-label="Professional profiles">
-            <a href="https://github.com/SHA-fayet" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-            <a href="https://www.linkedin.com/in/shafayet-muhtasim-36574b301" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-            <a href="https://zenodo.org/records/20390925" target="_blank" rel="noopener noreferrer">Zenodo <span aria-hidden="true">↗</span></a>
-            <a href="mailto:shafayet.shadab@gmail.com">Email <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <aside class="hero-visual" aria-label="Profile and professional focus">
-          <div class="visual-topline"><span>PROFILE / 001</span><span>DHaka, BD · 23.8103° N</span></div>
-          <div class="portrait-frame">
-            <div class="portrait-glow"></div>
-            <img class="portrait-image" src="assets/portrait.webp" alt="Portrait of Mohammed Shafayet Muhtasim Chowdhury" fetchpriority="high">
-            <div class="portrait-fallback" aria-hidden="true"><span>SC</span><small>ENGINEER<br>& RESEARCHER</small></div>
-            <div class="portrait-index">01 <span>—</span> 03</div>
-          </div>
-          <div class="visual-caption"><span class="availability-dot"></span><span>Open to PhD positions and engineering opportunities</span></div>
-          <div class="orbit-label orbit-one">COMPUTER VISION</div>
-          <div class="orbit-label orbit-two">FULL-STACK SYSTEMS</div>
-        </aside>
-      </div>
-      <div class="container hero-footnote"><span>SCROLL TO EXPLORE</span><span class="scroll-cue" aria-hidden="true">↓</span><span class="hero-footnote-line"></span><span>01 — 06</span></div>
-    </section>
+<main id="main">
+<section id="home" class="hero wrap">
+  <div class="hero-copy">
+    <h1><span>Mohammed Shafayet</span> <span>Muhtasim Chowdhury</span></h1>
+    <p class="role">Software engineer and AI researcher</p>
+    <p class="hero-lead">I research how machines see, and build the software that puts it to use.</p>
+    <p class="intro">I graduated with Distinction from BRAC University with a BSc in Computer Science and Engineering, and I am seeking a PhD position in computer vision and deep learning. My thesis predicts mango variety and flavour from a leaf, long before there is fruit to taste.</p>
+    <p class="actions"><a class="btn" href="#projects">Explore my work</a><a class="btn ghost" href="assets/Shafayet-Chowdhury-Resume.pdf" download>Download resume</a></p>
+    <ul class="socials" aria-label="Profiles"><li><a class="social" href="https://github.com/SHA-fayet" target="_blank" rel="noopener">GitHub</a></li><li><a class="social" href="https://www.linkedin.com/in/shafayet-muhtasim-36574b301" target="_blank" rel="noopener">LinkedIn</a></li><li><a class="social" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener">Zenodo</a></li><li><a class="social" href="mailto:shafayet.shadab@gmail.com">Email</a></li></ul>
+  </div>
+  <figure class="portrait">
+    <div class="frame"><img src="assets/portrait.webp" width="544" height="773" alt="Portrait of Mohammed Shafayet Muhtasim Chowdhury" fetchpriority="high"></div>
+    <figcaption>Dhaka, Bangladesh. Open to PhD positions worldwide.</figcaption>
+  </figure>
+</section>
+<div class="wrap strip"><div data-reveal><strong>BRAC University</strong><span>BSc in Computer Science and Engineering, graduated with Distinction</span></div><div data-reveal><strong>Under review</strong><span>Two manuscripts at Q1 journals, first author on one</span></div><div data-reveal><strong>Open data</strong><span>Mango leaf image dataset on Zenodo, CC BY 4.0</span></div></div>
 
-    <section class="credibility-band" aria-label="Professional highlights">
-      <div class="container credibility-grid">
-        <div class="credibility-item"><span class="micro-label">EDUCATION</span><strong>BRAC University</strong><p>BSc in Computer Science & Engineering · Distinction</p></div>
-        <div class="credibility-item"><span class="micro-label">RESEARCH</span><strong>2 manuscripts</strong><p>Under review at Q1 journals, as stated in the supplied profile</p></div>
-        <div class="credibility-item"><span class="micro-label">OPEN SCIENCE</span><strong>Public dataset</strong><p>Mango leaf images released on Zenodo · CC BY 4.0</p></div>
-      </div>
-    </section>
 
-    <section class="section section-about" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow"><span class="eyebrow-line"></span> THE PERSON BEHIND THE WORK</p>
-          <div class="section-heading-row"><h2 id="about-title">Engineering with<br><em>research in mind.</em></h2><span class="section-number">01 / ABOUT</span></div>
-        </div>
-        <div class="about-grid">
-          <div class="about-image-wrap reveal">
-            <img src="assets/about.webp" alt="Mohammed Shafayet Muhtasim Chowdhury" loading="lazy">
-            <div class="about-image-fallback" aria-hidden="true"><span>SC</span><small>BUILD · TEST · LEARN</small></div>
-            <span class="image-note">A curious mind. A practical approach.</span>
-          </div>
-          <div class="about-copy">
-            <p class="large-copy reveal">I work on both sides of a model: the research that makes it accurate, and the software that makes it useful.</p>
-            <p class="body-copy reveal">My background runs from 8086 assembly and OpenGL to Flask, React and PyTorch. That range helps me follow a problem across the stack—from the interface and API to the data and the model behind it.</p>
-            <div class="principles">
-              <article class="principle reveal"><span class="principle-index">01</span><div><h3>Engineering philosophy</h3><p>A model is only useful once people can reach it. I treat the schema, API, interface and deployment as part of the result.</p></div></article>
-              <article class="principle reveal"><span class="principle-index">02</span><div><h3>Research interests</h3><p>Computer vision, image processing, agricultural AI and biomedical image analysis.</p></div></article>
-              <article class="principle reveal"><span class="principle-index">03</span><div><h3>How I approach problems</h3><p>Start with the data, establish honest baselines, test assumptions and report what the experiments actually show.</p></div></article>
-              <article class="principle reveal"><span class="principle-index">04</span><div><h3>What I am working toward</h3><p>A PhD in computer vision and deep learning, while remaining open to software engineering and AI/ML research roles.</p></div></article>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+<section id="about" class="section wrap" aria-labelledby="about-h">
+  <header class="section-head" data-reveal><h2 id="about-h">About</h2></header>
+  
+<div class="about">
+  <figure data-reveal><img src="assets/about.webp" width="450" height="400" alt="Shafayet Chowdhury smiling slightly, standing in front of green foliage" loading="lazy"></figure>
+  <div>
+    <p class="lead" data-reveal>I work on both sides of a model: the research that makes it accurate, and the web application that lets someone actually use it.</p>
+    <p class="measure" data-reveal>My background runs from 8086 assembly and OpenGL to Flask, React and PyTorch. That range is useful. When a system misbehaves, I can follow the problem from the interface down to the data, and the data down to how it was collected.</p>
+    <dl class="points"><div data-reveal><dt>Engineering philosophy</dt><dd>A model is only useful once a person can reach it. I treat the schema, the API and the interface as part of the result.</dd></div><div data-reveal><dt>Research interests</dt><dd>Computer vision, image processing, agricultural AI and biomedical image analysis.</dd></div><div data-reveal><dt>Approach to problems</dt><dd>Start with the data. Establish what each single model can do before combining them, and report which claims were measured.</dd></div><div data-reveal><dt>Where I am headed</dt><dd>A PhD in computer vision and deep learning, where I can pair rigorous experiments with systems that people can use. I am also open to software engineering and AI/ML research roles.</dd></div></dl>
+  </div>
+</div>
+</section>
 
-    <section class="section section-expertise" id="expertise" aria-labelledby="expertise-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow"><span class="eyebrow-line"></span> TOOLS I PUT TO WORK</p>
-          <div class="section-heading-row"><h2 id="expertise-title">Technical <em>expertise.</em></h2><p class="heading-aside">A practical toolkit built through coursework, research and software projects—not a list of percentage ratings.</p></div>
-        </div>
-        <div class="expertise-grid">
-          <article class="expertise-card reveal"><div class="expertise-card-top"><span>01</span><span class="card-arrow">↗</span></div><h3>Programming languages</h3><p>Python, JavaScript, C++, PHP, SQL, Assembly (8086)</p><div class="evidence-links"><span>APPLIED IN</span><a href="#travelease">TravelEase</a><a href="#atm">Virtual ATM</a></div></article>
-          <article class="expertise-card reveal"><div class="expertise-card-top"><span>02</span><span class="card-arrow">↗</span></div><h3>Frontend development</h3><p>React, Redux, Vite, Tailwind CSS, Bootstrap, HTML5, CSS3</p><div class="evidence-links"><span>APPLIED IN</span><a href="#travelease">TravelEase</a><a href="#jms">JMS-Karagar</a></div></article>
-          <article class="expertise-card reveal"><div class="expertise-card-top"><span>03</span><span class="card-arrow">↗</span></div><h3>Backend development</h3><p>Flask, Node.js, Express.js, Django, Laravel</p><div class="evidence-links"><span>APPLIED IN</span><a href="#jms">JMS-Karagar</a><a href="#fintrack">FinTrack</a></div></article>
-          <article class="expertise-card reveal"><div class="expertise-card-top"><span>04</span><span class="card-arrow">↗</span></div><h3>Databases</h3><p>MySQL, MongoDB, Firebase</p><div class="evidence-links"><span>APPLIED IN</span><a href="#jms">JMS-Karagar</a><a href="#fintrack">FinTrack</a></div></article>
-          <article class="expertise-card reveal"><div class="expertise-card-top"><span>05</span><span class="card-arrow">↗</span></div><h3>AI & machine learning</h3><p>PyTorch, TensorFlow, Keras, clustering, variational autoencoders</p><div class="evidence-links"><span>APPLIED IN</span><a href="#music">Music clustering</a><a href="#thesis">Thesis</a></div></article>
-          <article class="expertise-card reveal"><div class="expertise-card-top"><span>06</span><span class="card-arrow">↗</span></div><h3>Deep learning & vision</h3><p>CNNs, Vision Transformer, DenseNet, ensembles, OpenCV</p><div class="evidence-links"><span>APPLIED IN</span><a href="#mangovision">MangoVision</a><a href="#thesis">Thesis</a></div></article>
-          <article class="expertise-card reveal"><div class="expertise-card-top"><span>07</span><span class="card-arrow">↗</span></div><h3>Research & data</h3><p>Field data collection, image preprocessing, model comparison, open dataset release</p><div class="evidence-links"><span>APPLIED IN</span><a href="#dataset">Dataset</a><a href="#thesis">Thesis</a></div></article>
-          <article class="expertise-card reveal"><div class="expertise-card-top"><span>08</span><span class="card-arrow">↗</span></div><h3>Tools & platforms</h3><p>Git, GitHub, Docker, Vercel, Render, PythonAnywhere, Microsoft Office</p><div class="evidence-links"><span>APPLIED IN</span><a href="#travelease">TravelEase</a><a href="#fintrack">FinTrack</a></div></article>
-        </div>
-      </div>
-    </section>
 
-    <section class="section section-work" id="work" aria-labelledby="work-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow"><span class="eyebrow-line"></span> SELECTED BUILDS</p>
-          <div class="section-heading-row"><h2 id="work-title">Work that moves<br><em>ideas into systems.</em></h2><p class="heading-aside">A selection of engineering and applied research projects. Each one starts with a problem worth solving.</p></div>
-        </div>
-        <div class="project-filters reveal" role="group" aria-label="Filter projects">
-          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span>10</span></button>
-          <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI / ML <span>03</span></button>
-          <button class="filter-button" type="button" data-filter="software" aria-pressed="false">Software <span>03</span></button>
-          <button class="filter-button" type="button" data-filter="systems" aria-pressed="false">Systems <span>04</span></button>
-        </div>
+<section id="expertise" class="section wrap" aria-labelledby="expertise-h">
+  <header class="section-head" data-reveal><h2 id="expertise-h">Technical expertise</h2><p>Each group points to work where you can see it applied.</p></header>
+  
+<div class="skills">
+  <div class="skill" data-reveal><h3>Programming languages</h3><p>Python, JavaScript, C++, PHP, SQL, Assembly (8086)</p><p class="evidence"><span>Seen in</span><a href="#travelease">TravelEase</a><a href="#more">Virtual ATM</a></p></div>
+  <div class="skill" data-reveal><h3>Frontend</h3><p>React, Redux, Vite, Tailwind CSS, Bootstrap, HTML5, CSS3</p><p class="evidence"><span>Seen in</span><a href="#travelease">TravelEase</a><a href="#jms">Jail Management</a></p></div>
+  <div class="skill" data-reveal><h3>Backend</h3><p>Flask, Node.js, Express.js, Django, Laravel</p><p class="evidence"><span>Seen in</span><a href="#jms">Jail Management</a><a href="#fintrack">FinTrack</a></p></div>
+  <div class="skill" data-reveal><h3>Databases</h3><p>MySQL, MongoDB, Firebase</p><p class="evidence"><span>Seen in</span><a href="#jms">Jail Management</a><a href="#fintrack">FinTrack</a></p></div>
+  <div class="skill" data-reveal><h3>AI and machine learning</h3><p>PyTorch, TensorFlow, Keras, clustering, variational autoencoders</p><p class="evidence"><span>Seen in</span><a href="#music">Music clustering</a><a href="#thesis">Thesis</a></p></div>
+  <div class="skill" data-reveal><h3>Deep learning and vision</h3><p>CNNs, Vision Transformer, DenseNet, ensembles, OpenCV</p><p class="evidence"><span>Seen in</span><a href="#mangovision">MangoVision</a><a href="#travelease">TravelEase</a></p></div>
+  <div class="skill" data-reveal><h3>Research and data</h3><p>Field data collection, image preprocessing, model comparison, open dataset release</p><p class="evidence"><span>Seen in</span><a href="#dataset">Dataset</a><a href="#thesis">Thesis</a></p></div>
+  <div class="skill" data-reveal><h3>Tools and platforms</h3><p>Git, GitHub, Docker, Vercel, Render, PythonAnywhere, Microsoft Office</p><p class="evidence"><span>Seen in</span><a href="#travelease">TravelEase</a><a href="#fintrack">FinTrack</a></p></div>
+</div>
+</section>
 
-        <article class="project-feature reveal" id="mangovision" data-category="ai">
-          <div class="project-visual mango-visual">
-            <div class="visual-kicker">01 / APPLIED AI</div>
-            <div class="mango-orbit orbit-a"></div><div class="mango-orbit orbit-b"></div>
-            <svg class="mango-leaf" viewBox="0 0 340 440" role="img" aria-label="Stylized mango leaf illustration"><defs><linearGradient id="leafFill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b6c995"/><stop offset="1" stop-color="#42634a"/></linearGradient></defs><path d="M169 18C228 69 306 154 304 249c-2 79-70 143-134 174C107 391 38 328 36 249 34 154 111 67 169 18Z" fill="url(#leafFill)" stroke="#d3e3b7" stroke-width="2"/><path d="M170 422c-3-101-2-206-1-397M169 88 106 47m63 41 62-41M169 143 77 93m92 50 92-50M169 201 48 148m121 53 121-53M169 260 43 211m126 49 126-49M169 318 67 285m102 33 102-33M169 366 104 343m65 23 65-23" fill="none" stroke="#e3edcc" stroke-opacity=".8" stroke-width="2"/></svg>
-            <div class="visual-data data-one"><span>VARIETY</span><strong>23</strong><small>classes in public dataset</small></div>
-            <div class="visual-data data-two"><span>MODEL</span><strong>3×</strong><small>backbone ensemble</small></div>
-            <div class="visual-caption-bottom">FROM LEAF IMAGE TO EARLY INSIGHT</div>
-          </div>
-          <div class="project-content">
-            <div class="project-meta"><span>APPLIED AI WEB PLATFORM</span><span>2026</span></div>
-            <h3>MangoVision</h3>
-            <p class="project-lead">Predicting mango variety and flavour from a leaf, before the fruit is available.</p>
-            <div class="project-story-grid">
-              <div><span class="micro-label">THE PROBLEM</span><p>Identifying mango varieties and expected flavour before harvest can depend on expert assessment or laboratory analysis.</p></div>
-              <div><span class="micro-label">THE SOLUTION</span><p>A web application that serves a thesis model and returns variety and sweet-or-sour predictions from a leaf image.</p></div>
-              <div><span class="micro-label">MY CONTRIBUTION</span><p>Developed and deployed the full-stack application and its model inference API.</p></div>
-              <div><span class="micro-label">TECH STACK</span><div class="tag-list"><span>PyTorch</span><span>OpenCV</span><span>React</span><span>Node.js</span></div></div>
-            </div>
-            <div class="project-outcome"><div><span class="micro-label">THESIS EXPERIMENT RESULTS</span><div class="metric-pair"><div><strong>97.57%</strong><span>Multiclass accuracy</span></div><div><strong>99.00%</strong><span>Binary accuracy</span></div></div></div><p>Reported results from thesis experiments; not a claim of independent external validation.</p></div>
-            <div class="project-links"><a class="text-link" href="https://mango-research.vercel.app/" target="_blank" rel="noopener noreferrer">View live platform <span>↗</span></a><a class="text-link" href="#thesis">Explore the research <span>↘</span></a><a class="text-link" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener noreferrer">Open dataset <span>↗</span></a></div>
-          </div>
-        </article>
 
-        <article class="project-feature reverse reveal" id="travelease" data-category="ai">
-          <div class="project-visual travel-visual">
-            <div class="visual-kicker">02 / COMPUTER VISION</div>
-            <div class="map-grid"></div><div class="map-route route-one"></div><div class="map-route route-two"></div>
-            <div class="map-pin pin-one"><span>01</span></div><div class="map-pin pin-two"><span>02</span></div><div class="map-pin pin-three"><span>03</span></div>
-            <div class="travel-card"><span>IMAGE SEARCH</span><strong>Find a place<br>from a photo.</strong><small>52 destination classes</small></div>
-            <div class="visual-caption-bottom">DISCOVER BANGLADESH THROUGH A CAMERA</div>
-          </div>
-          <div class="project-content">
-            <div class="project-meta"><span>TOURISM PLATFORM · IMAGE SEARCH</span><span>2026</span></div>
-            <h3>TravelEase</h3>
-            <p class="project-lead">A traveller uploads a photo of somewhere in Bangladesh. The platform identifies the destination and surfaces relevant tour packages.</p>
-            <div class="project-story-grid">
-              <div><span class="micro-label">THE PROBLEM</span><p>A traveller may recognize a place visually but not know its name or where to begin planning a visit.</p></div>
-              <div><span class="micro-label">THE SOLUTION</span><p>An image-recognition workflow connects a 52-class destination model to a tourism platform and package discovery.</p></div>
-              <div><span class="micro-label">MY CONTRIBUTION</span><p>Trained the destination-recognition model and connected inference endpoints to the React frontend.</p></div>
-              <div><span class="micro-label">TECH STACK</span><div class="tag-list"><span>PyTorch</span><span>React</span><span>Redux</span><span>Leaflet</span><span>Node.js</span><span>Express</span></div></div>
-            </div>
-            <div class="project-links"><a class="text-link" href="https://travelease-frontend-puce.vercel.app/" target="_blank" rel="noopener noreferrer">View live platform <span>↗</span></a><a class="text-link" href="https://github.com/SHA-fayet/travelease_frontend" target="_blank" rel="noopener noreferrer">Frontend repository <span>↗</span></a></div>
-          </div>
-        </article>
+<section id="projects" class="section wrap" aria-labelledby="projects-h">
+  <header class="section-head" data-reveal><h2 id="projects-h">Featured projects</h2></header>
+  
 
-        <article class="project-feature reveal" id="jms" data-category="software">
-          <div class="project-visual jms-visual">
-            <div class="visual-kicker">03 / FULL-STACK ENGINEERING</div>
-            <div class="dashboard-window"><div class="window-bar"><i></i><i></i><i></i><span>JMS / ADMIN</span></div><div class="dashboard-body"><div class="dash-sidebar"><b></b><i></i><i></i><i></i><i></i></div><div class="dash-main"><div class="dash-heading"></div><div class="dash-stats"><i></i><i></i><i></i></div><div class="dash-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="dash-table"><i></i><i></i><i></i><i></i></div></div></div></div>
-            <div class="visual-caption-bottom">CONNECTED RECORDS · ROLE-BASED ACCESS</div>
-          </div>
-          <div class="project-content">
-            <div class="project-meta"><span>JAIL MANAGEMENT SYSTEM</span><span>2025</span></div>
-            <h3>JMS-Karagar</h3>
-            <p class="project-lead">A role-based management system for connected inmate, cell, transfer, visitor and staff workflows.</p>
-            <div class="project-story-grid">
-              <div><span class="micro-label">THE PROBLEM</span><p>Inmate records, cell capacity, transfers and visit requests are interconnected; inconsistent records can create operational problems.</p></div>
-              <div><span class="micro-label">THE SOLUTION</span><p>A Flask and MySQL application for inmate records, cells, transfers, visits, punishments, work assignments and alerts.</p></div>
-              <div><span class="micro-label">MY CONTRIBUTION</span><p>Built route modules, relational schema, templates and session-based role access for admins and jailers.</p></div>
-              <div><span class="micro-label">TECH STACK</span><div class="tag-list"><span>Flask</span><span>MySQL</span><span>Bootstrap</span><span>Chart.js</span></div></div>
-            </div>
-            <div class="project-outcome compact-outcome"><div><span class="micro-label">SYSTEM DESIGN</span><div class="metric-pair"><div><strong>13</strong><span>Database tables</span></div><div><strong>2</strong><span>Staff roles</span></div></div></div><p>Includes admin and jailer permissions, plus hashed password verification.</p></div>
-            <div class="project-links"><a class="text-link" href="https://github.com/SHA-fayet/Jail_Management_System" target="_blank" rel="noopener noreferrer">View source code <span>↗</span></a></div>
-          </div>
-        </article>
+<article class="project" id="mangovision" data-reveal>
+  <div class="project-side">
+    <h3>MangoVision</h3>
+    <p class="kind">Applied AI web platform, 2026</p>
+    <ol class="flow" aria-label="How data moves through the system"><li>Leaf photo</li><li>Inference API</li><li>Triensemble model</li><li>Variety and flavour</li></ol>
+  </div>
+  <div class="project-main">
+    <dl>
+      <div><dt>Problem</dt><dd>Telling mango varieties and flavour apart before harvest otherwise depends on expert eyes or laboratory analysis.</dd></div>
+      <div><dt>Solution</dt><dd>A web application that serves my thesis model, so a leaf image returns a variety and a sweet or sour prediction.</dd></div>
+      <div><dt>My part</dt><dd>Developed and deployed the full-stack application and its model inference API.</dd></div>
+    </dl>
+    <details>
+      <summary>Challenge and outcome</summary>
+      <dl>
+        <div><dt>Challenge</dt><dd>Carrying a three-backbone research ensemble out of experiments and into a service that answers in real time.</dd></div>
+        <div><dt>Outcome</dt><dd>Live on Vercel. The underlying model reached 97.57% multiclass and 99.00% binary accuracy in thesis experiments.</dd></div>
+      </dl>
+    </details>
+    <ul class="stack" aria-label="Technologies"><li>PyTorch</li><li>OpenCV</li><li>React</li><li>Node.js</li></ul>
+    <p class="links"><a class="btn sm" href="https://mango-research.vercel.app/" target="_blank" rel="noopener">Live demo</a><a class="link" href="#thesis">Read the research</a><a class="link" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener">Dataset on Zenodo</a></p>
+  </div>
+</article>
+<article class="project" id="travelease" data-reveal>
+  <div class="project-side">
+    <h3>TravelEase</h3>
+    <p class="kind">Tourism platform with image search, 2026</p>
+    <ol class="flow" aria-label="How data moves through the system"><li>User photo</li><li>Express API</li><li>52-class model</li><li>Tour packages</li></ol>
+  </div>
+  <div class="project-main">
+    <dl>
+      <div><dt>Problem</dt><dd>A traveller may have a photo of a place in Bangladesh and no idea what it is called.</dd></div>
+      <div><dt>Solution</dt><dd>Upload the photo: a vision model names the destination and the app shows matching tour packages.</dd></div>
+      <div><dt>My part</dt><dd>Trained the 52-class recognition model and connected its inference endpoints to the React frontend.</dd></div>
+    </dl>
+    <details>
+      <summary>Challenge and outcome</summary>
+      <dl>
+        <div><dt>Challenge</dt><dd>Distinguishing 52 destinations from casual user photos, then turning a label into something bookable.</dd></div>
+        <div><dt>Outcome</dt><dd>52 destination classes. Live on Vercel, with its backend hosted on Render.</dd></div>
+      </dl>
+    </details>
+    <ul class="stack" aria-label="Technologies"><li>PyTorch</li><li>React</li><li>Redux</li><li>Leaflet</li><li>Node.js</li><li>Express.js</li></ul>
+    <p class="links"><a class="btn sm" href="https://travelease-frontend-puce.vercel.app/" target="_blank" rel="noopener">Live demo</a><a class="link" href="https://github.com/SHA-fayet/travelease_frontend" target="_blank" rel="noopener">Frontend code</a></p>
+  </div>
+</article>
+<article class="project" id="jms" data-reveal>
+  <div class="project-side">
+    <h3>JMS-Karagar</h3>
+    <p class="kind">Jail management system, 2025</p>
+    <ol class="flow" aria-label="How data moves through the system"><li>Visit request</li><li>Staff approval</li><li>Visitor log</li><li>Inmate record</li></ol>
+  </div>
+  <div class="project-main">
+    <dl>
+      <div><dt>Problem</dt><dd>Inmate records, cells, transfers and visits are connected, and errors between them matter.</dd></div>
+      <div><dt>Solution</dt><dd>A Flask and MySQL application covering inmates, cells, transfer history, visit requests, punishments, work assignments and alerts.</dd></div>
+      <div><dt>My part</dt><dd>Built the application: route modules, relational schema, templates and session-based access.</dd></div>
+    </dl>
+    <details>
+      <summary>Challenge and outcome</summary>
+      <dl>
+        <div><dt>Challenge</dt><dd>Separating what admins, jailers and the public can do, including a public visit-request form that feeds a staff approval queue.</dd></div>
+        <div><dt>Outcome</dt><dd>13-table MySQL schema, admin and jailer roles, and hashed password checks.</dd></div>
+      </dl>
+    </details>
+    <ul class="stack" aria-label="Technologies"><li>Flask</li><li>MySQL</li><li>Bootstrap</li><li>Chart.js</li></ul>
+    <p class="links"><a class="link" href="https://github.com/SHA-fayet/Jail_Management_System" target="_blank" rel="noopener">View code</a></p>
+  </div>
+</article>
+<article class="project" id="fintrack" data-reveal>
+  <div class="project-side">
+    <h3>FinTrack</h3>
+    <p class="kind">Personal finance platform, 2023</p>
+    <ol class="flow" aria-label="How data moves through the system"><li>Expense entry</li><li>Flask app</li><li>MySQL</li><li>Monthly summary</li></ol>
+  </div>
+  <div class="project-main">
+    <dl>
+      <div><dt>Problem</dt><dd>Tracking spending by hand makes it hard to see where a monthly budget goes.</dd></div>
+      <div><dt>Solution</dt><dd>A multi-user web app with expense tracking, budget categories, chart dashboards and monthly summaries.</dd></div>
+      <div><dt>My part</dt><dd>Built and deployed the full stack, including the database design and authentication.</dd></div>
+    </dl>
+    <details>
+      <summary>Challenge and outcome</summary>
+      <dl>
+        <div><dt>Challenge</dt><dd>Keeping each user’s financial data separate, with bcrypt-hashed sign-in and role-based access.</dd></div>
+        <div><dt>Outcome</dt><dd>Delivered in a 4-week cycle and hosted on PythonAnywhere, with a normalised schema of 6+ tables.</dd></div>
+      </dl>
+    </details>
+    <ul class="stack" aria-label="Technologies"><li>Flask</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li></ul>
+    
+  </div>
+</article>
+<h3 class="sub" id="more" data-reveal>More work</h3>
+<ul class="more">
+  <li id="ronokhetro" data-reveal><h4><a class="link" href="https://github.com/SHA-fayet/Ronokhetro-Battle-Ground" target="_blank" rel="noopener">Ronokhetro</a></h4><p>A 3D tank arena with enemy waves, boss fights and upgrades. Team project.</p><span>Python, PyOpenGL</span></li>
+  <li id="music" data-reveal><h4><a class="link" href="https://github.com/SHA-fayet/Music-Genre-Clustering-VAE" target="_blank" rel="noopener">Music genre clustering</a></h4><p>Hybrid Beta-VAE over audio spectrograms and lyric embeddings. Neural networks coursework.</p><span>Python, PyTorch</span></li>
+  <li id="games" data-reveal><h4><a class="link" href="https://github.com/SHA-fayet/OpenGL-Games" target="_blank" rel="noopener">OpenGL games</a></h4><p>A collection of 2D and 3D games, including a maze explorer and cricket.</p><span>Python, PyOpenGL</span></li>
+  <li id="atm" data-reveal><h4>Virtual ATM</h4><p>PIN check with three-attempt lockout, withdrawal, deposit and balance.</p><span>8086 Assembly</span></li>
+  <li id="blood" data-reveal><h4>Blood donation system</h4><p>Donor tracking and data management with role-based access.</p><span>Laravel, MySQL</span></li>
+  <li id="hardware" data-reveal><h4>Hardware builds</h4><p>Water level indicator, micro climate predictor and a line-following, obstacle-avoiding robot.</p><span>Sensors, Arduino</span></li>
+</ul>
+</section>
 
-        <article class="project-feature reverse reveal" id="fintrack" data-category="software">
-          <div class="project-visual finance-visual">
-            <div class="visual-kicker">04 / WEB APPLICATION</div>
-            <div class="finance-widget"><div class="finance-label">MONTHLY OVERVIEW <span>↗</span></div><div class="finance-total">৳ 24,580<span>illustrative interface</span></div><div class="finance-bars"><i style="--h:30%"></i><i style="--h:52%"></i><i style="--h:44%"></i><i style="--h:72%"></i><i style="--h:56%"></i><i style="--h:86%"></i><i style="--h:66%"></i><i style="--h:95%"></i></div><div class="finance-months"><span>JAN</span><span>FEB</span><span>MAR</span><span>APR</span><span>MAY</span><span>JUN</span><span>JUL</span><span>AUG</span></div></div>
-            <div class="visual-caption-bottom">TRACK · UNDERSTAND · PLAN</div>
-          </div>
-          <div class="project-content">
-            <div class="project-meta"><span>PERSONAL FINANCE PLATFORM</span><span>2023</span></div>
-            <h3>FinTrack</h3>
-            <p class="project-lead">A multi-user expense and budget tracking application designed to make monthly spending easier to understand.</p>
-            <div class="project-story-grid">
-              <div><span class="micro-label">THE PROBLEM</span><p>Manual expense tracking makes it difficult to see spending patterns and understand where a monthly budget goes.</p></div>
-              <div><span class="micro-label">THE SOLUTION</span><p>A web app with expense tracking, budget categories, dashboard charts and monthly summaries.</p></div>
-              <div><span class="micro-label">MY CONTRIBUTION</span><p>Built and deployed the full stack, including database design and authentication.</p></div>
-              <div><span class="micro-label">TECH STACK</span><div class="tag-list"><span>Flask</span><span>MySQL</span><span>JavaScript</span><span>Bootstrap</span></div></div>
-            </div>
-            <div class="project-outcome compact-outcome"><div><span class="micro-label">DELIVERY</span><div class="metric-pair"><div><strong>4 weeks</strong><span>Development cycle</span></div><div><strong>6+</strong><span>Database tables</span></div></div></div><p>Hosted on PythonAnywhere, with a normalized database design.</p></div>
-          </div>
-        </article>
 
-        <div class="more-work-heading reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> EXPERIMENTS & OTHER BUILDS</p><h3>More work, <em>more range.</em></h3></div><span class="section-number">05—06 / ADDITIONAL</span></div>
-        <div class="more-work-grid">
-          <article class="mini-project reveal" id="ronokhetro" data-category="systems"><span class="mini-number">05</span><div><p class="mini-kind">3D GAME · TEAM PROJECT</p><h4><a href="https://github.com/SHA-fayet/Ronokhetro-Battle-Ground" target="_blank" rel="noopener noreferrer">Ronokhetro <span>↗</span></a></h4><p>A 3D tank arena featuring enemy waves, boss fights and upgrades.</p><div class="tag-list"><span>Python</span><span>PyOpenGL</span></div></div></article>
-          <article class="mini-project reveal" id="music" data-category="ai"><span class="mini-number">06</span><div><p class="mini-kind">MACHINE LEARNING · COURSEWORK</p><h4><a href="https://github.com/SHA-fayet/Music-Genre-Clustering-VAE" target="_blank" rel="noopener noreferrer">Music genre clustering <span>↗</span></a></h4><p>A hybrid Beta-VAE using audio spectrograms and lyric embeddings, with clustering comparisons.</p><div class="tag-list"><span>Python</span><span>PyTorch</span><span>VAE</span></div></div></article>
-          <article class="mini-project reveal" id="games" data-category="systems"><span class="mini-number">07</span><div><p class="mini-kind">COMPUTER GRAPHICS</p><h4><a href="https://github.com/SHA-fayet/OpenGL-Games" target="_blank" rel="noopener noreferrer">OpenGL games <span>↗</span></a></h4><p>A collection of 2D and 3D games, including a maze explorer and cricket.</p><div class="tag-list"><span>Python</span><span>PyOpenGL</span></div></div></article>
-          <article class="mini-project reveal" id="atm" data-category="systems"><span class="mini-number">08</span><div><p class="mini-kind">LOW-LEVEL PROGRAMMING</p><h4>Virtual ATM</h4><p>An 8086 Assembly program with PIN verification, a three-attempt lockout, deposits, withdrawals and balance checks.</p><div class="tag-list"><span>8086 Assembly</span></div></div></article>
-          <article class="mini-project reveal" id="blood" data-category="software"><span class="mini-number">09</span><div><p class="mini-kind">WEB APPLICATION</p><h4>Blood donation system</h4><p>A donor tracking and data-management application with role-based access.</p><div class="tag-list"><span>Laravel</span><span>MySQL</span></div></div></article>
-          <article class="mini-project reveal" id="hardware" data-category="systems"><span class="mini-number">10</span><div><p class="mini-kind">EMBEDDED & IOT</p><h4>Hardware builds</h4><p>Water-level indicator, micro-climate predictor, and a line-following, obstacle-avoiding robot.</p><div class="tag-list"><span>Sensors</span><span>Arduino</span></div></div></article>
-        </div>
-      </div>
-    </section>
+<section id="research" class="section wrap" aria-labelledby="research-h">
+  <header class="section-head" data-reveal><h2 id="research-h">Research and publications</h2><p>Labelled by status, so published, submitted, ongoing and unpublished work are never mixed.</p></header>
+  
+<ul class="ledger" aria-label="Research by publication status">
+  <li data-reveal><span class="status is-submitted">Submitted</span><div><h3>Two manuscripts from the thesis</h3><p>Submitted to Q1 international journals and under peer review. I am the first author on one of them. Links and DOIs will follow acceptance.</p></div></li>
+  <li data-reveal><span class="status is-published">Published</span><div><h3>Mango leaf image dataset</h3><p>Open dataset on Zenodo with a DOI. This is a data release, not a peer-reviewed paper.</p></div><a class="link" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener">View record</a></li>
+  <li data-reveal><span class="status is-ongoing">Ongoing</span><div><h3>Biomedical image analysis</h3><p>Deep learning with CNNs and Vision Transformers for medical image classification at BRAC University. Details are confidential for now.</p></div></li>
+  <li data-reveal><span class="status">Unpublished</span><div><h3>Music genre clustering with a Beta-VAE</h3><p>Coursework comparing latent representations with K-Means, agglomerative clustering and DBSCAN.</p></div><a class="link" href="https://github.com/SHA-fayet/Music-Genre-Clustering-VAE" target="_blank" rel="noopener">View code</a></li>
+</ul>
 
-    <section class="section section-research" id="research" aria-labelledby="research-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow"><span class="eyebrow-line"></span> QUESTIONS, METHODS & FINDINGS</p>
-          <div class="section-heading-row"><h2 id="research-title">Research with<br><em>clear provenance.</em></h2><p class="heading-aside">Research status is shown explicitly. Published data, manuscripts under review and ongoing work are kept distinct.</p></div>
-        </div>
-        <div class="research-layout">
-          <div class="research-ledger">
-            <article class="ledger-item reveal"><div class="status-label status-review"><span></span> UNDER REVIEW</div><div class="ledger-copy"><h3>Two manuscripts from the thesis</h3><p>Submitted to Q1 international journals and under peer review, according to the supplied profile. First author on one manuscript. Publication links and DOIs will be added following acceptance.</p></div><span class="ledger-arrow" aria-hidden="true">↗</span></article>
-            <article class="ledger-item reveal"><div class="status-label status-published"><span></span> DATA RELEASE</div><div class="ledger-copy"><h3>Mango leaf image dataset</h3><p>An openly available, dual-labelled image dataset released on Zenodo. This is a dataset publication, not a peer-reviewed research paper.</p><a class="text-link" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener noreferrer">View Zenodo record <span>↗</span></a></div><span class="ledger-arrow" aria-hidden="true">↗</span></article>
-            <article class="ledger-item reveal"><div class="status-label status-ongoing"><span></span> ONGOING</div><div class="ledger-copy"><h3>Biomedical image analysis</h3><p>Deep learning with CNNs and Vision Transformers for medical image classification at BRAC University. Further details are withheld for now.</p></div><span class="ledger-arrow" aria-hidden="true">↗</span></article>
-            <article class="ledger-item reveal"><div class="status-label status-unpublished"><span></span> UNPUBLISHED</div><div class="ledger-copy"><h3>Music genre clustering with a Beta-VAE</h3><p>Coursework exploring latent representations with K-Means, agglomerative clustering and DBSCAN.</p><a class="text-link" href="https://github.com/SHA-fayet/Music-Genre-Clustering-VAE" target="_blank" rel="noopener noreferrer">View repository <span>↗</span></a></div><span class="ledger-arrow" aria-hidden="true">↗</span></article>
-          </div>
-          <aside class="research-note reveal"><span class="note-symbol">“</span><p>Good research is not only about a strong result. It is about making the method, data and limitations understandable.</p><span class="note-caption">RESEARCH PRINCIPLE / 01</span></aside>
-        </div>
+<div class="study" id="thesis">
+  <div class="study-text">
+    <h3 data-reveal>From leaf to fruit: predicting mango variety and flavour early</h3>
+    <p class="measure" data-reveal>Leaves are available long before fruit. The thesis asks whether a photograph of one can identify the variety and indicate whether the fruit will be sweet or sour. Supervisor: Dr. Chowdhury Mofizur Rahman.</p>
+    <ol class="method" aria-label="Method" data-reveal>
+      <li><strong>Collect</strong><span>Leaf images, 11,200+ in the thesis experiments</span></li>
+      <li><strong>Prepare</strong><span>Preprocessing and morphological feature extraction with OpenCV</span></li>
+      <li><strong>Learn</strong><span>CNN, Vision Transformer and DenseNet trained as baselines</span></li>
+      <li><strong>Combine</strong><span>Triensemble prediction of variety and flavour</span></li>
+    </ol>
+    <table data-reveal>
+      <caption>Thesis results. The ensemble outperformed each individual baseline.</caption>
+      <thead><tr><th scope="col">Task</th><th scope="col">Predicts</th><th scope="col">Accuracy</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Multiclass</th><td>Mango variety</td><td class="num">97.57%</td></tr>
+        <tr><th scope="row">Binary</th><td>Sweet or sour</td><td class="num">99.00%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  
+<figure class="specimen" data-lens="cnn" data-reveal>
+  <svg viewBox="40 0 340 540" role="img" aria-label="Illustration of a mango leaf overlaid with how each model in the ensemble reads it">
+    <defs><clipPath id="blade"><path d="M210 18 C262 62 338 160 336 270 C334 380 270 452 214 512 C160 456 86 384 84 272 C82 160 156 66 210 18 Z"/></clipPath></defs>
+    <path class="blade" d="M210 18 C262 62 338 160 336 270 C334 380 270 452 214 512 C160 456 86 384 84 272 C82 160 156 66 210 18 Z"/>
+    <g class="veins" fill="none"><path class="midrib" d="M214 538 C208 470 211 390 211 300 S211 110 210 20"/><path d="M211 124 Q 184.9 104 153 68.1"/><path d="M211 124 Q 237.1 104 269 68.1"/><path d="M211 184 Q 170.5 164 121 110.5"/><path d="M211 184 Q 251.5 164 301 110.5"/><path d="M211 246 Q 162.4 226 103 162.6"/><path d="M211 246 Q 259.6 226 319 162.6"/><path d="M211 308 Q 162.4 288 103 224.6"/><path d="M211 308 Q 259.6 288 319 224.6"/><path d="M211 370 Q 170.5 350 121 296.5"/><path d="M211 370 Q 251.5 350 301 296.5"/><path d="M211 430 Q 185.8 410 155 375.2"/><path d="M211 430 Q 236.2 410 267 375.2"/></g>
+    <g class="layer layer-cnn" clip-path="url(#blade)"><path d="M70 0V540M98 0V540M126 0V540M154 0V540M182 0V540M210 0V540M238 0V540M266 0V540M294 0V540M322 0V540M350 0V540M60 18H360M60 46H360M60 74H360M60 102H360M60 130H360M60 158H360M60 186H360M60 214H360M60 242H360M60 270H360M60 298H360M60 326H360M60 354H360M60 382H360M60 410H360M60 438H360M60 466H360M60 494H360"/><rect class="kernel" x="98" y="102" width="84" height="84"/></g>
+    <g class="layer layer-vit"><g clip-path="url(#blade)"><path d="M70 0V540M126 0V540M182 0V540M238 0V540M294 0V540M350 0V540M60 18H360M60 74H360M60 130H360M60 186H360M60 242H360M60 298H360M60 354H360M60 410H360M60 466H360"/><rect x="154" y="130" width="56" height="56" style="--i:0"/><rect x="210" y="186" width="56" height="56" style="--i:1"/><rect x="126" y="242" width="56" height="56" style="--i:2"/><rect x="238" y="270" width="56" height="56" style="--i:3"/><rect x="182" y="354" width="56" height="56" style="--i:4"/><rect x="210" y="74" width="56" height="56" style="--i:5"/></g></g>
+    <g class="layer layer-dense"><line x1="153" y1="68.1" x2="121" y2="110.5"/><line x1="153" y1="68.1" x2="301" y2="110.5"/><line x1="153" y1="68.1" x2="103" y2="162.6"/><line x1="153" y1="68.1" x2="319" y2="162.6"/><line x1="269" y1="68.1" x2="301" y2="110.5"/><line x1="269" y1="68.1" x2="103" y2="162.6"/><line x1="269" y1="68.1" x2="319" y2="162.6"/><line x1="269" y1="68.1" x2="103" y2="224.6"/><line x1="121" y1="110.5" x2="103" y2="162.6"/><line x1="121" y1="110.5" x2="319" y2="162.6"/><line x1="121" y1="110.5" x2="103" y2="224.6"/><line x1="121" y1="110.5" x2="319" y2="224.6"/><line x1="301" y1="110.5" x2="319" y2="162.6"/><line x1="301" y1="110.5" x2="103" y2="224.6"/><line x1="301" y1="110.5" x2="319" y2="224.6"/><line x1="301" y1="110.5" x2="121" y2="296.5"/><line x1="103" y1="162.6" x2="103" y2="224.6"/><line x1="103" y1="162.6" x2="319" y2="224.6"/><line x1="103" y1="162.6" x2="121" y2="296.5"/><line x1="103" y1="162.6" x2="301" y2="296.5"/><line x1="319" y1="162.6" x2="319" y2="224.6"/><line x1="319" y1="162.6" x2="121" y2="296.5"/><line x1="319" y1="162.6" x2="301" y2="296.5"/><line x1="319" y1="162.6" x2="155" y2="375.2"/><line x1="103" y1="224.6" x2="121" y2="296.5"/><line x1="103" y1="224.6" x2="301" y2="296.5"/><line x1="103" y1="224.6" x2="155" y2="375.2"/><line x1="103" y1="224.6" x2="267" y2="375.2"/><line x1="319" y1="224.6" x2="301" y2="296.5"/><line x1="319" y1="224.6" x2="155" y2="375.2"/><line x1="319" y1="224.6" x2="267" y2="375.2"/><line x1="121" y1="296.5" x2="155" y2="375.2"/><line x1="121" y1="296.5" x2="267" y2="375.2"/><line x1="301" y1="296.5" x2="267" y2="375.2"/><circle cx="153" cy="68.1" r="4"/><circle cx="269" cy="68.1" r="4"/><circle cx="121" cy="110.5" r="4"/><circle cx="301" cy="110.5" r="4"/><circle cx="103" cy="162.6" r="4"/><circle cx="319" cy="162.6" r="4"/><circle cx="103" cy="224.6" r="4"/><circle cx="319" cy="224.6" r="4"/><circle cx="121" cy="296.5" r="4"/><circle cx="301" cy="296.5" r="4"/><circle cx="155" cy="375.2" r="4"/><circle cx="267" cy="375.2" r="4"/></g>
+  </svg>
+  <div class="lenses" role="group" aria-label="Choose how the leaf is read">
+    <button type="button" data-lens="cnn" aria-pressed="true">CNN</button>
+    <button type="button" data-lens="vit" aria-pressed="false">ViT</button>
+    <button type="button" data-lens="dense" aria-pressed="false">DenseNet</button>
+  </div>
+  <figcaption id="lens-text" aria-live="polite">A convolutional network slides small filters across the leaf to pick up local texture and edges.</figcaption>
+</figure>
+</div>
 
-        <article class="thesis-panel" id="thesis">
-          <div class="thesis-header reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> UNDERGRADUATE THESIS</p><h3>From leaf to fruit:<br><em>predicting mango variety and flavour early.</em></h3></div><span class="thesis-year">2025 — 2026</span></div>
-          <div class="thesis-intro reveal"><p>Leaves are available long before fruit. The thesis investigates whether a photograph of a mango leaf can help identify its variety and indicate whether the fruit is expected to be sweet or sour.</p><p class="supervisor">SUPERVISOR <strong>Dr. Chowdhury Mofizur Rahman</strong></p></div>
-          <div class="thesis-method reveal">
-            <div class="method-step"><span>01 / COLLECT</span><strong>11,200+</strong><p>Leaf images used in thesis experiments</p></div>
-            <div class="method-step"><span>02 / PREPARE</span><strong>OpenCV</strong><p>Image preprocessing and morphological feature extraction</p></div>
-            <div class="method-step"><span>03 / LEARN</span><strong>3 models</strong><p>CNN, Vision Transformer and DenseNet baselines</p></div>
-            <div class="method-step"><span>04 / COMBINE</span><strong>Tri-ensemble</strong><p>Combined prediction of variety and flavour</p></div>
-          </div>
-          <div class="results-block reveal"><div class="results-heading"><span class="micro-label">REPORTED THESIS EXPERIMENTS</span><span class="results-context">Baseline comparison and ensemble evaluation</span></div><div class="results-grid"><div class="result-card"><span>MULTICLASS CLASSIFICATION</span><strong>97.57<small>%</small></strong><p>Mango variety prediction accuracy</p></div><div class="result-card"><span>BINARY CLASSIFICATION</span><strong>99.00<small>%</small></strong><p>Sweet-or-sour prediction accuracy</p></div></div><p class="results-footnote">These figures are reproduced from the supplied portfolio content and should be interpreted in the context of the thesis evaluation protocol.</p></div>
-        </article>
+<div class="dataset" id="dataset" data-reveal>
+  <div>
+    <h3>The public dataset</h3>
+    <p>The public release is a smaller, curated set of 1,873 original images collected in Rajshahi District orchards, separate from the larger 11,200+ image set used in the thesis. Each image carries two labels: variety and flavour. Flavour labels came from consultation with local gardeners and agricultural officers.</p>
+    <dl class="facts">
+      <div><dt>Original images</dt><dd>1,873</dd></div>
+      <div><dt>Preprocessed images</dt><dd>1,759</dd></div>
+      <div><dt>Varieties</dt><dd>23</dd></div>
+      <div><dt>Licence</dt><dd>CC BY 4.0</dd></div>
+    </dl>
+    <p class="links"><a class="link" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener">Open on Zenodo</a><a class="link" href="https://doi.org/10.5281/zenodo.20390925" target="_blank" rel="noopener">DOI 10.5281/zenodo.20390925</a><button type="button" class="link" id="cite">Copy citation</button></p>
+    <p id="cite-text" class="cite">Prottasha, M. L., Haseen, F. T., Nahin, W., Chowdhury, M. S. M., Mehedi, M. H. K., Nasim, H. I., &amp; Rahman, C. M. (2026). <i>A dual-labeled mango leaf image dataset for varietal classification and flavor prediction</i> (Version v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20390925</p>
+  </div>
+  <div>
+    <ul class="varieties" aria-label="The 23 varieties"><li>Aamrupali</li><li class="sour">Asshina</li><li>BananaMango</li><li>Barifor</li><li>BaroMashi</li><li>BlackStone</li><li>Dudhkumor</li><li>Fazli</li><li>Guti</li><li>Haribhanga</li><li>Himsagar</li><li>Jalibandha</li><li>Kachamitha</li><li>Kathimon</li><li>Khirshapat</li><li>Lokna</li><li>Misridomdom</li><li>Nagra</li><li>Patra</li><li>Shendri</li><li>Shurjodim</li><li>Surmafajli</li><li>Totapuri</li></ul>
+    <p class="legend">Asshina is labelled sour. The other 22 are labelled sweet.</p>
+  </div>
+</div>
+</section>
 
-        <article class="dataset-panel" id="dataset">
-          <div class="dataset-main reveal"><p class="eyebrow"><span class="eyebrow-line"></span> OPEN DATASET</p><h3>A public resource for<br><em>mango leaf research.</em></h3><p class="dataset-description">The public release is a curated set of 1,873 original images collected in Rajshahi District orchards, separate from the larger image set used in the thesis experiments. Each image has two labels: variety and flavour. Flavour labels were informed by consultation with local gardeners and agricultural officers.</p><div class="dataset-facts"><div><strong>1,873</strong><span>Original images</span></div><div><strong>1,759</strong><span>Preprocessed images</span></div><div><strong>23</strong><span>Mango varieties</span></div><div><strong>CC BY 4.0</strong><span>Open licence</span></div></div><div class="dataset-actions"><a class="button button-primary" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener noreferrer">Explore dataset <span>↗</span></a><a class="text-link" href="https://doi.org/10.5281/zenodo.20390925" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.20390925 <span>↗</span></a><button class="text-link copy-citation" id="copy-citation" type="button">Copy dataset citation <span>⧉</span></button></div></div>
-          <div class="dataset-side reveal"><div class="variety-heading"><span>CLASS LABELS</span><span>23 VARIETIES</span></div><ul class="variety-list" aria-label="Mango variety labels"><li>Aamrupali</li><li>Asshina <small>SOUR</small></li><li>BananaMango</li><li>Barifor</li><li>BaroMashi</li><li>BlackStone</li><li>Dudhkumor</li><li>Fazli</li><li>Guti</li><li>Haribhanga</li><li>Himsagar</li><li>Jalibandha</li><li>Kachamitha</li><li>Kathimon</li><li>Khirshapat</li><li>Lokna</li><li>Misridomdom</li><li>Nagra</li><li>Patra</li><li>Shendri</li><li>Shurjodim</li><li>Surmafajli</li><li>Totapuri</li></ul><p class="variety-note">Asshina is labelled sour; the other 22 varieties are labelled sweet, as described in the supplied dataset information.</p><p class="citation-text" id="citation-text">Prottasha, M. L., Haseen, F. T., Nahin, W., Chowdhury, M. S. M., Mehedi, M. H. K., Nasim, H. I., &amp; Rahman, C. M. (2026). <i>A dual-labeled mango leaf image dataset for varietal classification and flavor prediction</i> (Version v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20390925</p><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></div>
-        </article>
-      </div>
-    </section>
 
-    <section class="section section-journey" id="journey" aria-labelledby="journey-title">
-      <div class="container">
-        <div class="section-heading reveal"><p class="eyebrow"><span class="eyebrow-line"></span> EDUCATION & MILESTONES</p><div class="section-heading-row"><h2 id="journey-title">The path so <em>far.</em></h2><p class="heading-aside">The experiences and milestones that shaped my approach to engineering and research.</p></div></div>
-        <div class="timeline">
-          <article class="timeline-entry reveal"><span class="timeline-date">MAY 2026</span><div><span class="timeline-type">OPEN SCIENCE</span><h3>Mango leaf image dataset released</h3><p class="timeline-org">Zenodo</p><p>Co-author and data collector of a dual-labelled mango leaf image dataset.</p></div></article>
-          <article class="timeline-entry reveal"><span class="timeline-date">2025 — 2026</span><div><span class="timeline-type">RESEARCH</span><h3>Undergraduate thesis research</h3><p class="timeline-org">BRAC University</p><p>Computer Vision Framework for Early-Stage Mango Quality Prediction and Classification. Supervised by Dr. Chowdhury Mofizur Rahman.</p></div></article>
-          <article class="timeline-entry reveal"><span class="timeline-date">2022 — 2026</span><div><span class="timeline-type">EDUCATION</span><h3>BSc in Computer Science and Engineering</h3><p class="timeline-org">BRAC University · Dhaka, Bangladesh</p><p>Graduated with Distinction.</p></div></article>
-          <article class="timeline-entry reveal"><span class="timeline-date">2020</span><div><span class="timeline-type">HIGHER SECONDARY</span><h3>Higher Secondary Certificate</h3><p class="timeline-org">Notre Dame College · Dhaka</p><p>GPA 5.00 / 5.00 (Golden A+). National Government Scholarship.</p></div></article>
-          <article class="timeline-entry reveal"><span class="timeline-date">2018</span><div><span class="timeline-type">SECONDARY</span><h3>Secondary School Certificate</h3><p class="timeline-org">Chattogram Collegiate School</p><p>GPA 5.00 / 5.00 (Golden A+). National Government Scholarship.</p></div></article>
-        </div>
-        <div class="achievements reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> RECOGNITION</p><h3>Milestones worth<br><em>mentioning.</em></h3></div><div class="achievement-list"><article><span>01</span><div><h4>Graduated with Distinction</h4><p>BSc in CSE, BRAC University, 2026</p></div></article><article><span>02</span><div><h4>National Government Scholarship — twice</h4><p>Ministry of Education, Bangladesh, for SSC and HSC results</p></div></article><article><span>03</span><div><h4>Golden A+ in SSC and HSC</h4><p>GPA 5.00 out of 5.00 in both examinations</p></div></article><article><span>04</span><div><h4>Public research dataset</h4><p>Released on Zenodo under the CC BY 4.0 licence</p></div></article></div></div>
-      </div>
-    </section>
+<section id="education" class="section wrap" aria-labelledby="education-h">
+  <header class="section-head" data-reveal><h2 id="education-h">Education and milestones</h2></header>
+  
+<ol class="timeline">
+  <li data-reveal><span class="when">May 2026</span><div><h3>Open dataset published</h3><p class="org">Zenodo</p><p>Co-author and data collector of a dual-labelled mango leaf image dataset.</p></div></li>
+  <li data-reveal><span class="when">2025 – 2026</span><div><h3>Undergraduate thesis research</h3><p class="org">BRAC University</p><p>Computer Vision Framework for Early-Stage Mango Quality Prediction and Classification. Supervised by Dr. Chowdhury Mofizur Rahman.</p></div></li>
+  <li data-reveal><span class="when">2022 – 2026</span><div><h3>BSc in Computer Science and Engineering</h3><p class="org">BRAC University, Dhaka</p><p>Graduated with Distinction.</p></div></li>
+  <li data-reveal><span class="when">2020</span><div><h3>Higher Secondary Certificate</h3><p class="org">Notre Dame College, Dhaka</p><p>GPA 5.00 out of 5.00 (Golden A+). National Government Scholarship.</p></div></li>
+  <li data-reveal><span class="when">2018</span><div><h3>Secondary School Certificate</h3><p class="org">Chattogram Collegiate School</p><p>GPA 5.00 out of 5.00 (Golden A+). National Government Scholarship.</p></div></li>
+</ol>
+<h3 class="sub" id="achievements" data-reveal>Achievements</h3>
+<ul class="awards"><li data-reveal><h4>Graduated with Distinction</h4><p>BSc in CSE, BRAC University, 2026</p></li><li data-reveal><h4>National Government Scholarship, twice</h4><p>Ministry of Education, Bangladesh, for SSC and HSC results</p></li><li data-reveal><h4>Golden A+ in SSC and HSC</h4><p>GPA 5.00 out of 5.00 in both</p></li><li data-reveal><h4>Public research dataset</h4><p>Released on Zenodo under CC BY 4.0</p></li></ul>
+</section>
 
-    <section class="contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-container">
-        <div class="contact-heading reveal"><p class="eyebrow"><span class="eyebrow-line"></span> HAVE A GOOD QUESTION OR AN INTERESTING PROBLEM?</p><h2 id="contact-title">Let’s make<br><em>something matter.</em></h2><p>I welcome conversations with research supervisors, collaborators, engineering teams and people building thoughtful technology.</p></div>
-        <div class="contact-grid">
-          <div class="contact-details reveal"><span class="micro-label">GET IN TOUCH</span><a class="contact-email" href="mailto:shafayet.shadab@gmail.com">shafayet.shadab<br>@gmail.com <span>↗</span></a><button class="copy-email" id="copy-email" type="button">Copy email address <span>⧉</span></button><div class="contact-socials"><a href="https://github.com/SHA-fayet" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/shafayet-muhtasim-36574b301" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a><a href="https://zenodo.org/records/20390925" target="_blank" rel="noopener noreferrer">Zenodo <span>↗</span></a></div><p class="contact-location"><span class="availability-dot"></span> Based in Dhaka, Bangladesh · Open to opportunities worldwide</p><p id="email-copy-status" class="sr-only" role="status" aria-live="polite"></p></div>
-          <form class="contact-form reveal" id="contact-form" action="https://formsubmit.co/shafayet.shadab@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="New message from your portfolio">
-            <input type="hidden" name="_template" value="table">
-            <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <div class="form-intro"><span class="micro-label">SEND A MESSAGE</span><span>Fields marked * are required</span></div>
-            <label for="contact-name">Your name *</label><input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Jane Smith" required>
-            <label for="contact-email">Your email *</label><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="150" placeholder="jane@company.com" required>
-            <label for="contact-message">What would you like to discuss? *</label><textarea id="contact-message" name="message" rows="4" minlength="10" maxlength="3000" placeholder="Tell me a little about it…" required></textarea>
-            <button class="button button-light" type="submit">Send message <span>↗</span></button>
-            <p class="form-note" id="form-note" role="status" aria-live="polite">The form uses FormSubmit. The first submission may require email activation.</p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
 
-  <footer class="site-footer">
-    <div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">SC<span></span></span><span class="brand-copy">Shafayet Chowdhury<small>ENGINEERING · RESEARCH</small></span></a><p>Building useful things.<br>Asking better questions.</p><a class="back-top" href="#top">Back to top <span>↑</span></a></div>
-    <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Mohammed Shafayet Muhtasim Chowdhury</span><span>DESIGNED WITH INTENTION · BUILT FOR THE WEB</span><span>DHAKA, BANGLADESH</span></div>
-  </footer>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="assets/main.js" defer></script>
+<section id="contact" class="section wrap" aria-labelledby="contact-h">
+  <header class="section-head" data-reveal><h2 id="contact-h">Looking for a PhD student or engineer?</h2></header>
+  
+<div class="contact">
+  <div data-reveal>
+    <p class="lead">I am seeking a PhD position in computer vision and deep learning, and I welcome supervisors, collaborators and recruiters.</p>
+    <p class="mail"><a class="link" href="mailto:shafayet.shadab@gmail.com">shafayet.shadab@gmail.com</a><button type="button" class="link" id="copy-mail" data-mail="shafayet.shadab@gmail.com">Copy address</button></p>
+    <ul class="socials"><li><a class="social" href="https://github.com/SHA-fayet" target="_blank" rel="noopener">GitHub</a></li><li><a class="social" href="https://www.linkedin.com/in/shafayet-muhtasim-36574b301" target="_blank" rel="noopener">LinkedIn</a></li><li><a class="social" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener">Zenodo</a></li><li><a class="social" href="mailto:shafayet.shadab@gmail.com">Email</a></li></ul>
+  </div>
+  <form id="form" action="https://formsubmit.co/shafayet.shadab@gmail.com" method="post" data-endpoint="https://formsubmit.co/ajax/shafayet.shadab@gmail.com" data-key="" data-mail="shafayet.shadab@gmail.com" data-reveal>
+    
+    <label>Name<input name="name" autocomplete="name" required maxlength="100"></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required maxlength="150"></label>
+    <label>Message<textarea name="message" rows="5" required minlength="10" maxlength="3000"></textarea></label>
+    <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="hidden" name="subject" value="Message from your portfolio">
+    <button class="btn" type="submit">Send message</button>
+    <p id="form-status" role="status"></p>
+  </form>
+</div>
+</section>
+</main>
+
+<footer class="wrap foot"><p>© <span id="year">2026</span> Mohammed Shafayet Muhtasim Chowdhury</p><a href="#home">Back to top</a></footer>
+<script src="assets/main.js" defer></script>
 </body>
 </html>
