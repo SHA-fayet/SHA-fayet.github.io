@@ -1,303 +1,384 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mohammed Shafayet Muhtasim Chowdhury | Software Engineer and AI Researcher</title>
-<meta name="description" content="Mohammed Shafayet Muhtasim Chowdhury: software engineer and AI researcher in Dhaka. Graduated with Distinction from BRAC University and seeking a PhD in computer vision and deep learning.">
-<link rel="canonical" href="https://sha-fayet.github.io/">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Mohammed Shafayet Muhtasim Chowdhury">
-<meta property="og:description" content="Software engineer and AI researcher seeking a PhD in computer vision and deep learning.">
-<meta property="og:url" content="https://sha-fayet.github.io/">
-<meta property="og:image" content="https://sha-fayet.github.io/assets/social-card.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#fafaf8">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="assets/styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mohammed Shafayet Muhtasim Chowdhury","url":"https://sha-fayet.github.io/","jobTitle":"Software engineer and AI researcher","image":"https://sha-fayet.github.io/assets/portrait.webp","email":"mailto:shafayet.shadab@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"alumniOf":{"@type":"CollegeOrUniversity","name":"BRAC University"},"knowsAbout":["Computer vision","Deep learning","Software engineering"],"sameAs":["https://github.com/SHA-fayet","https://www.linkedin.com/in/shafayet-muhtasim-36574b301"]}</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Shafayet Muhtasim Chowdhury | Software Engineer & AI Researcher</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Rich, Dynamic Dark Theme & Glassmorphism Variables */
+        :root {
+            --bg-color: #050b14;
+            --glass-bg: rgba(15, 23, 42, 0.6);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --accent-1: #00f2fe;
+            --accent-2: #4facfe;
+            --text-main: #ffffff;
+            --text-muted: #a0aec0;
+            --gradient: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+        /* Animated Background */
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(-45deg, #050b14, #0a192f, #050b14, #112240);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Sticky Glass Navigation */
+        nav {
+            position: fixed; top: 0; width: 100%;
+            background: rgba(5, 11, 20, 0.8);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 1rem 5%;
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--text-main); text-decoration: none; }
+        .logo span { color: var(--accent-2); }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a { color: var(--text-muted); text-decoration: none; transition: color 0.3s; font-weight: 500; }
+        .nav-links a:hover { color: var(--accent-1); }
+
+        section { padding: 8rem 5% 4rem; max-width: 1200px; margin: 0 auto; }
+        
+        .section-title {
+            font-size: 3rem; margin-bottom: 3rem; text-align: center;
+            background: var(--gradient);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+        }
+
+        /* Glassmorphism Cards */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(79, 172, 254, 0.15);
+            border: 1px solid rgba(79, 172, 254, 0.4);
+        }
+
+        /* Hero Section */
+        #home {
+            min-height: 100vh; display: flex; align-items: center; justify-content: space-between;
+            padding-top: 6rem;
+        }
+        .hero-text { flex: 1; padding-right: 2rem; }
+        .hero-text h1 { font-size: 4rem; line-height: 1.2; margin-bottom: 1.5rem; }
+        .hero-text h1 span { background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-text p { font-size: 1.2rem; color: var(--text-muted); margin-bottom: 2.5rem; max-width: 600px; }
+        
+        .hero-img-container { flex: 1; display: flex; justify-content: flex-end; }
+        .hero-img {
+            width: 400px; height: 400px; border-radius: 30%;
+            object-fit: cover;
+            border: 4px solid transparent;
+            background: linear-gradient(var(--bg-color), var(--bg-color)) padding-box, 
+                        var(--gradient) border-box;
+            background-image: url('profile.jpeg');
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 0 50px rgba(79, 172, 254, 0.3);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Buttons */
+        .btn {
+            padding: 0.8rem 2.5rem; border-radius: 30px; font-weight: 600; text-decoration: none;
+            background: var(--gradient); color: white; transition: all 0.3s ease; display: inline-block;
+            border: none; cursor: pointer;
+        }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(79, 172, 254, 0.4); }
+        .btn-outline { 
+            background: transparent; border: 2px solid var(--accent-2); 
+            color: var(--text-main); margin-left: 1rem; 
+        }
+        .btn-outline:hover { background: rgba(79, 172, 254, 0.1); }
+
+        /* Grid Layouts */
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: stretch; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+
+        /* Tags */
+        .tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.5rem; }
+        .tech-tag { 
+            background: rgba(255, 255, 255, 0.05); color: var(--accent-1); 
+            padding: 0.4rem 1rem; border-radius: 20px; font-size: 0.85rem; 
+            border: 1px solid var(--glass-border); font-weight: 500;
+        }
+
+        /* Specific Component Tweaks */
+        .skill-category h3 { margin-bottom: 1rem; color: var(--text-main); border-bottom: 1px solid var(--glass-border); padding-bottom: 0.5rem; }
+        .project-card i { font-size: 2.5rem; background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 1rem; }
+        .project-card h3 { margin-bottom: 1rem; }
+        .project-card p { color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.95rem; }
+        
+        .stat-box { text-align: center; }
+        .stat-box h2 { font-size: 3.5rem; background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 0.5rem; }
+
+        /* Contact Section */
+        .social-links { display: flex; justify-content: center; gap: 1.5rem; margin-top: 2.5rem; }
+        .social-links a { 
+            display: inline-flex; justify-content: center; align-items: center;
+            width: 60px; height: 60px; border-radius: 50%; 
+            background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border);
+            color: var(--text-main); font-size: 1.5rem; transition: all 0.3s;
+        }
+        .social-links a:hover { color: var(--accent-1); transform: translateY(-5px) rotate(8deg); border-color: var(--accent-1); }
+
+        @media (max-width: 900px) {
+            #home { flex-direction: column-reverse; text-align: center; padding-top: 8rem; }
+            .hero-text { padding-right: 0; }
+            .hero-text h1 { font-size: 3rem; }
+            .grid-2 { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+        }
+    </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="progress" aria-hidden="true"></div>
-<header class="top">
-  <div class="wrap top-in">
-    <a class="brand" href="#home" aria-label="Mohammed Shafayet Muhtasim Chowdhury, back to top"><span class="mark" aria-hidden="true">SC</span><span class="brand-name">Shafayet Chowdhury</span></a>
-    <nav id="nav" aria-label="Main"><ul><li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#projects">Projects</a></li><li><a href="#research">Research</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></nav>
-    <div class="tools">
-      <button type="button" id="theme" aria-label="Switch colour theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z"/></svg></button>
-      <button type="button" id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
-    </div>
-  </div>
-</header>
 
-<main id="main">
-<section id="home" class="hero wrap">
-  <div class="hero-copy">
-    <h1><span>Mohammed Shafayet</span> <span>Muhtasim Chowdhury</span></h1>
-    <p class="role">Software engineer and AI researcher</p>
-    <p class="hero-lead">I research how machines see, and build the software that puts it to use.</p>
-    <p class="intro">I graduated with Distinction from BRAC University with a BSc in Computer Science and Engineering, and I am seeking a PhD position in computer vision and deep learning. My thesis predicts mango variety and flavour from a leaf, long before there is fruit to taste.</p>
-    <p class="actions"><a class="btn" href="#projects">Explore my work</a><a class="btn ghost" href="assets/Shafayet-Chowdhury-Resume.pdf" download>Download resume</a></p>
-    <ul class="socials" aria-label="Profiles"><li><a class="social" href="https://github.com/SHA-fayet" target="_blank" rel="noopener">GitHub</a></li><li><a class="social" href="https://www.linkedin.com/in/shafayet-muhtasim-36574b301" target="_blank" rel="noopener">LinkedIn</a></li><li><a class="social" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener">Zenodo</a></li><li><a class="social" href="mailto:shafayet.shadab@gmail.com">Email</a></li></ul>
-  </div>
-  <figure class="portrait">
-    <div class="frame"><img src="assets/portrait.webp" width="544" height="773" alt="Portrait of Mohammed Shafayet Muhtasim Chowdhury" fetchpriority="high"></div>
-    <figcaption>Dhaka, Bangladesh. Open to PhD positions worldwide.</figcaption>
-  </figure>
-</section>
-<div class="wrap strip"><div data-reveal><strong>BRAC University</strong><span>BSc in Computer Science and Engineering, graduated with Distinction</span></div><div data-reveal><strong>Under review</strong><span>Two manuscripts at Q1 journals, first author on one</span></div><div data-reveal><strong>Open data</strong><span>Mango leaf image dataset on Zenodo, CC BY 4.0</span></div></div>
+    <nav>
+        <a href="#home" class="logo">Sha<span>fayet</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
 
+    <section id="home">
+        <div class="hero-text" data-aos="fade-right" data-aos-duration="1500">
+            <h1>Hi, I'm Shafayet<br><span>Software Engineer &<br>AI Researcher</span></h1>
+            <p>I build robust full-stack applications and research artificial intelligence and machine learning solutions to solve complex, real-world problems.</p>
+            <a href="#projects" class="btn">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="hero-img-container" data-aos="zoom-in" data-aos-duration="1500">
+            <div class="hero-img"></div>
+        </div>
+    </section>
 
-<section id="about" class="section wrap" aria-labelledby="about-h">
-  <header class="section-head" data-reveal><h2 id="about-h">About</h2></header>
-  
-<div class="about">
-  <figure data-reveal><img src="assets/about.webp" width="450" height="400" alt="Shafayet Chowdhury smiling slightly, standing in front of green foliage" loading="lazy"></figure>
-  <div>
-    <p class="lead" data-reveal>I work on both sides of a model: the research that makes it accurate, and the web application that lets someone actually use it.</p>
-    <p class="measure" data-reveal>My background runs from 8086 assembly and OpenGL to Flask, React and PyTorch. That range is useful. When a system misbehaves, I can follow the problem from the interface down to the data, and the data down to how it was collected.</p>
-    <dl class="points"><div data-reveal><dt>Engineering philosophy</dt><dd>A model is only useful once a person can reach it. I treat the schema, the API and the interface as part of the result.</dd></div><div data-reveal><dt>Research interests</dt><dd>Computer vision, image processing, agricultural AI and biomedical image analysis.</dd></div><div data-reveal><dt>Approach to problems</dt><dd>Start with the data. Establish what each single model can do before combining them, and report which claims were measured.</dd></div><div data-reveal><dt>Where I am headed</dt><dd>A PhD in computer vision and deep learning, where I can pair rigorous experiments with systems that people can use. I am also open to software engineering and AI/ML research roles.</dd></div></dl>
-  </div>
-</div>
-</section>
+    <section id="about">
+        <div class="grid-2">
+            <div class="glass-card" data-aos="fade-up" data-aos-duration="1000">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">About <span style="color: var(--accent-2);">Me</span></h2>
+                <p style="color: var(--text-muted); margin-bottom: 1rem;">I am a <strong>Computer Science and Engineering (CSE)</strong> graduate from BRAC University (CGPA 3.5+), a National Government Scholarship recipient, and deeply passionate about advancing artificial intelligence and software engineering technologies.</p>
+                <p style="color: var(--text-muted); margin-bottom: 2rem;">My core interest lies in AI/ML research and bridging the gap between theoretical models and practical software development. From writing low-level assembly language simulators to architecting complex convolutional neural networks and full-stack web platforms, I thrive in environments that challenge me to solve real-world problems through innovative engineering.</p>
+                
+                <h3 style="font-size: 1.5rem; margin-bottom: 1rem; border-bottom: 1px solid var(--glass-border); padding-bottom: 0.5rem;">My Interests</h3>
+                <div class="tags">
+                    <span class="tech-tag"><i class="fas fa-microscope"></i> AI/ML Research</span>
+                    <span class="tech-tag"><i class="fas fa-brain"></i> Machine Learning</span>
+                    <span class="tech-tag"><i class="fas fa-eye"></i> Computer Vision</span>
+                    <span class="tech-tag"><i class="fas fa-image"></i> Image Processing</span>
+                    <span class="tech-tag"><i class="fas fa-server"></i> Backend Architecture</span>
+                    <span class="tech-tag"><i class="fas fa-code"></i> Full-Stack Web</span>
+                </div>
+            </div>
+            
+            <div id="skills" class="glass-card" data-aos="fade-left" data-aos-duration="1000">
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Technical <span style="color: var(--accent-2);">Skills</span></h2>
+                <div class="skill-category">
+                    <h3>Languages & Core</h3>
+                    <div class="tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">C++</span>
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">Assembly (8086)</span>
+                    </div>
+                </div>
+                <div class="skill-category" style="margin-top: 1.5rem;">
+                    <h3>Web & Frameworks</h3>
+                    <div class="tags">
+                        <span class="tech-tag">Laravel</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">Bootstrap</span>
+                        <span class="tech-tag">HTML5 / CSS3</span>
+                        <span class="tech-tag">PythonAnywhere</span>
+                        <span class="tech-tag">Ngrok</span>
+                    </div>
+                </div>
+                <div class="skill-category" style="margin-top: 1.5rem;">
+                    <h3>AI & Tools</h3>
+                    <div class="tags">
+                        <span class="tech-tag">Deep Learning (CNN, ViT, DenseNet)</span>
+                        <span class="tech-tag">Computer Vision</span>
+                        <span class="tech-tag">MySQL Database</span>
+                        <span class="tech-tag">Git / GitHub</span>
+                        <span class="tech-tag">Microsoft Office</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <section id="research">
+        <h2 class="section-title" data-aos="fade-down">Academic Excellence</h2>
+        <div class="glass-card" data-aos="flip-up" data-aos-duration="1000">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+                <div>
+                    <h3 style="font-size: 2rem; display: flex; align-items: center; gap: 10px;">
+                        <i class="fas fa-leaf" style="color: #2ecc71;"></i> Agricultural AI Analysis
+                    </h3>
+                </div>
+                <span style="background: rgba(46, 204, 113, 0.1); color: #2ecc71; padding: 0.5rem 1.5rem; border-radius: 30px; border: 1px solid #2ecc71; font-weight: 600; letter-spacing: 1px;">Q1 JOURNALS SUBMITTED</span>
+            </div>
+            
+            <div class="grid-2" style="gap: 2rem; align-items: center;">
+                <div>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.1rem;">My culminating thesis focuses on the intersection of agriculture and artificial intelligence. I designed a novel Deep Learning model specifically engineered to classify mango leaf morphology.</p>
+                    <p style="color: var(--text-muted); font-size: 1.1rem;">By analyzing the visual data of over 11,200 leaves through a <strong>Triensemble Framework</strong> (CNN, ViT, DenseNet) and Computer Vision techniques, the system achieved <strong>97.57% accuracy</strong> on multiclass classification and <strong>99.00% accuracy</strong> on binary prediction—detecting exact fruit varieties and predicting pre-harvest sweetness/sourness profiles.</p>
+                </div>
+                <div class="tags" style="align-content: center; justify-content: center;">
+                    <span class="tech-tag" style="font-size: 1rem; padding: 0.8rem 1.5rem;">Python / TensorFlow</span>
+                    <span class="tech-tag" style="font-size: 1rem; padding: 0.8rem 1.5rem;">Triensemble Framework</span>
+                    <span class="tech-tag" style="font-size: 1rem; padding: 0.8rem 1.5rem;">Computer Vision</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section id="expertise" class="section wrap" aria-labelledby="expertise-h">
-  <header class="section-head" data-reveal><h2 id="expertise-h">Technical expertise</h2><p>Each group points to work where you can see it applied.</p></header>
-  
-<div class="skills">
-  <div class="skill" data-reveal><h3>Programming languages</h3><p>Python, JavaScript, C++, PHP, SQL, Assembly (8086)</p><p class="evidence"><span>Seen in</span><a href="#travelease">TravelEase</a><a href="#more">Virtual ATM</a></p></div>
-  <div class="skill" data-reveal><h3>Frontend</h3><p>React, Redux, Vite, Tailwind CSS, Bootstrap, HTML5, CSS3</p><p class="evidence"><span>Seen in</span><a href="#travelease">TravelEase</a><a href="#jms">Jail Management</a></p></div>
-  <div class="skill" data-reveal><h3>Backend</h3><p>Flask, Node.js, Express.js, Django, Laravel</p><p class="evidence"><span>Seen in</span><a href="#jms">Jail Management</a><a href="#fintrack">FinTrack</a></p></div>
-  <div class="skill" data-reveal><h3>Databases</h3><p>MySQL, MongoDB, Firebase</p><p class="evidence"><span>Seen in</span><a href="#jms">Jail Management</a><a href="#fintrack">FinTrack</a></p></div>
-  <div class="skill" data-reveal><h3>AI and machine learning</h3><p>PyTorch, TensorFlow, Keras, clustering, variational autoencoders</p><p class="evidence"><span>Seen in</span><a href="#music">Music clustering</a><a href="#thesis">Thesis</a></p></div>
-  <div class="skill" data-reveal><h3>Deep learning and vision</h3><p>CNNs, Vision Transformer, DenseNet, ensembles, OpenCV</p><p class="evidence"><span>Seen in</span><a href="#mangovision">MangoVision</a><a href="#travelease">TravelEase</a></p></div>
-  <div class="skill" data-reveal><h3>Research and data</h3><p>Field data collection, image preprocessing, model comparison, open dataset release</p><p class="evidence"><span>Seen in</span><a href="#dataset">Dataset</a><a href="#thesis">Thesis</a></p></div>
-  <div class="skill" data-reveal><h3>Tools and platforms</h3><p>Git, GitHub, Docker, Vercel, Render, PythonAnywhere, Microsoft Office</p><p class="evidence"><span>Seen in</span><a href="#travelease">TravelEase</a><a href="#fintrack">FinTrack</a></p></div>
-</div>
-</section>
+    <section id="projects">
+        <h2 class="section-title" data-aos="fade-down">Engineering Works</h2>
+        <div class="grid-3">
+            
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="100">
+                <i class="fas fa-seedling"></i>
+                <h3>MangoVision Platform</h3>
+                <p>Developed and deployed a scalable full-stack web application serving a complex machine learning model to end-users for real-time mango quality and leaf classification inference.</p>
+                <div class="tags"><span class="tech-tag">Web App</span><span class="tech-tag">AI Deployment</span></div>
+            </div>
 
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-chart-line"></i>
+                <h3>FINTRACK Platform</h3>
+                <p>A full-stack finance management web application designed for dynamic expense tracking, budget planning, and data visualization. Hosted live via PythonAnywhere.</p>
+                <div class="tags"><span class="tech-tag">Flask</span><span class="tech-tag">MySQL</span><span class="tech-tag">JS</span></div>
+            </div>
 
-<section id="projects" class="section wrap" aria-labelledby="projects-h">
-  <header class="section-head" data-reveal><h2 id="projects-h">Featured projects</h2></header>
-  
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="300">
+                <i class="fas fa-lock"></i>
+                <h3>Jail Management System</h3>
+                <p>A secure, database-driven administrative application engineered to manage complex inmate records, role-based access control, and prison logistics efficiently.</p>
+                <div class="tags"><span class="tech-tag">Flask</span><span class="tech-tag">MySQL</span></div>
+            </div>
 
-<article class="project" id="mangovision" data-reveal>
-  <div class="project-side">
-    <h3>MangoVision</h3>
-    <p class="kind">Applied AI web platform, 2026</p>
-    <ol class="flow" aria-label="How data moves through the system"><li>Leaf photo</li><li>Inference API</li><li>Triensemble model</li><li>Variety and flavour</li></ol>
-  </div>
-  <div class="project-main">
-    <dl>
-      <div><dt>Problem</dt><dd>Telling mango varieties and flavour apart before harvest otherwise depends on expert eyes or laboratory analysis.</dd></div>
-      <div><dt>Solution</dt><dd>A web application that serves my thesis model, so a leaf image returns a variety and a sweet or sour prediction.</dd></div>
-      <div><dt>My part</dt><dd>Developed and deployed the full-stack application and its model inference API.</dd></div>
-    </dl>
-    <details>
-      <summary>Challenge and outcome</summary>
-      <dl>
-        <div><dt>Challenge</dt><dd>Carrying a three-backbone research ensemble out of experiments and into a service that answers in real time.</dd></div>
-        <div><dt>Outcome</dt><dd>Live on Vercel. The underlying model reached 97.57% multiclass and 99.00% binary accuracy in thesis experiments.</dd></div>
-      </dl>
-    </details>
-    <ul class="stack" aria-label="Technologies"><li>PyTorch</li><li>OpenCV</li><li>React</li><li>Node.js</li></ul>
-    <p class="links"><a class="btn sm" href="https://mango-research.vercel.app/" target="_blank" rel="noopener">Live demo</a><a class="link" href="#thesis">Read the research</a><a class="link" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener">Dataset on Zenodo</a></p>
-  </div>
-</article>
-<article class="project" id="travelease" data-reveal>
-  <div class="project-side">
-    <h3>TravelEase</h3>
-    <p class="kind">Tourism platform with image search, 2026</p>
-    <ol class="flow" aria-label="How data moves through the system"><li>User photo</li><li>Express API</li><li>52-class model</li><li>Tour packages</li></ol>
-  </div>
-  <div class="project-main">
-    <dl>
-      <div><dt>Problem</dt><dd>A traveller may have a photo of a place in Bangladesh and no idea what it is called.</dd></div>
-      <div><dt>Solution</dt><dd>Upload the photo: a vision model names the destination and the app shows matching tour packages.</dd></div>
-      <div><dt>My part</dt><dd>Trained the 52-class recognition model and connected its inference endpoints to the React frontend.</dd></div>
-    </dl>
-    <details>
-      <summary>Challenge and outcome</summary>
-      <dl>
-        <div><dt>Challenge</dt><dd>Distinguishing 52 destinations from casual user photos, then turning a label into something bookable.</dd></div>
-        <div><dt>Outcome</dt><dd>52 destination classes. Live on Vercel, with its backend hosted on Render.</dd></div>
-      </dl>
-    </details>
-    <ul class="stack" aria-label="Technologies"><li>PyTorch</li><li>React</li><li>Redux</li><li>Leaflet</li><li>Node.js</li><li>Express.js</li></ul>
-    <p class="links"><a class="btn sm" href="https://travelease-frontend-puce.vercel.app/" target="_blank" rel="noopener">Live demo</a><a class="link" href="https://github.com/SHA-fayet/travelease_frontend" target="_blank" rel="noopener">Frontend code</a></p>
-  </div>
-</article>
-<article class="project" id="jms" data-reveal>
-  <div class="project-side">
-    <h3>JMS-Karagar</h3>
-    <p class="kind">Jail management system, 2025</p>
-    <ol class="flow" aria-label="How data moves through the system"><li>Visit request</li><li>Staff approval</li><li>Visitor log</li><li>Inmate record</li></ol>
-  </div>
-  <div class="project-main">
-    <dl>
-      <div><dt>Problem</dt><dd>Inmate records, cells, transfers and visits are connected, and errors between them matter.</dd></div>
-      <div><dt>Solution</dt><dd>A Flask and MySQL application covering inmates, cells, transfer history, visit requests, punishments, work assignments and alerts.</dd></div>
-      <div><dt>My part</dt><dd>Built the application: route modules, relational schema, templates and session-based access.</dd></div>
-    </dl>
-    <details>
-      <summary>Challenge and outcome</summary>
-      <dl>
-        <div><dt>Challenge</dt><dd>Separating what admins, jailers and the public can do, including a public visit-request form that feeds a staff approval queue.</dd></div>
-        <div><dt>Outcome</dt><dd>13-table MySQL schema, admin and jailer roles, and hashed password checks.</dd></div>
-      </dl>
-    </details>
-    <ul class="stack" aria-label="Technologies"><li>Flask</li><li>MySQL</li><li>Bootstrap</li><li>Chart.js</li></ul>
-    <p class="links"><a class="link" href="https://github.com/SHA-fayet/Jail_Management_System" target="_blank" rel="noopener">View code</a></p>
-  </div>
-</article>
-<article class="project" id="fintrack" data-reveal>
-  <div class="project-side">
-    <h3>FinTrack</h3>
-    <p class="kind">Personal finance platform, 2023</p>
-    <ol class="flow" aria-label="How data moves through the system"><li>Expense entry</li><li>Flask app</li><li>MySQL</li><li>Monthly summary</li></ol>
-  </div>
-  <div class="project-main">
-    <dl>
-      <div><dt>Problem</dt><dd>Tracking spending by hand makes it hard to see where a monthly budget goes.</dd></div>
-      <div><dt>Solution</dt><dd>A multi-user web app with expense tracking, budget categories, chart dashboards and monthly summaries.</dd></div>
-      <div><dt>My part</dt><dd>Built and deployed the full stack, including the database design and authentication.</dd></div>
-    </dl>
-    <details>
-      <summary>Challenge and outcome</summary>
-      <dl>
-        <div><dt>Challenge</dt><dd>Keeping each user’s financial data separate, with bcrypt-hashed sign-in and role-based access.</dd></div>
-        <div><dt>Outcome</dt><dd>Delivered in a 4-week cycle and hosted on PythonAnywhere, with a normalised schema of 6+ tables.</dd></div>
-      </dl>
-    </details>
-    <ul class="stack" aria-label="Technologies"><li>Flask</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li></ul>
-    
-  </div>
-</article>
-<h3 class="sub" id="more" data-reveal>More work</h3>
-<ul class="more">
-  <li id="ronokhetro" data-reveal><h4><a class="link" href="https://github.com/SHA-fayet/Ronokhetro-Battle-Ground" target="_blank" rel="noopener">Ronokhetro</a></h4><p>A 3D tank arena with enemy waves, boss fights and upgrades. Team project.</p><span>Python, PyOpenGL</span></li>
-  <li id="music" data-reveal><h4><a class="link" href="https://github.com/SHA-fayet/Music-Genre-Clustering-VAE" target="_blank" rel="noopener">Music genre clustering</a></h4><p>Hybrid Beta-VAE over audio spectrograms and lyric embeddings. Neural networks coursework.</p><span>Python, PyTorch</span></li>
-  <li id="games" data-reveal><h4><a class="link" href="https://github.com/SHA-fayet/OpenGL-Games" target="_blank" rel="noopener">OpenGL games</a></h4><p>A collection of 2D and 3D games, including a maze explorer and cricket.</p><span>Python, PyOpenGL</span></li>
-  <li id="atm" data-reveal><h4>Virtual ATM</h4><p>PIN check with three-attempt lockout, withdrawal, deposit and balance.</p><span>8086 Assembly</span></li>
-  <li id="blood" data-reveal><h4>Blood donation system</h4><p>Donor tracking and data management with role-based access.</p><span>Laravel, MySQL</span></li>
-  <li id="hardware" data-reveal><h4>Hardware builds</h4><p>Water level indicator, micro climate predictor and a line-following, obstacle-avoiding robot.</p><span>Sensors, Arduino</span></li>
-</ul>
-</section>
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="400">
+                <i class="fas fa-money-check-alt"></i>
+                <h3>Virtual ATM</h3>
+                <p>A robust simulation of core ATM banking logic (PIN verification, withdrawals, balance checks) written entirely in low-level memory operations and zero OS abstractions.</p>
+                <div class="tags"><span class="tech-tag">Assembly 8086</span></div>
+            </div>
 
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="500">
+                <i class="fas fa-gamepad"></i>
+                <h3>Ronokhetro</h3>
+                <p>A graphical combat game developed from scratch, featuring custom AABB collision detection, physics calculation, and real-time graphical rendering at a stable 60 FPS.</p>
+                <div class="tags"><span class="tech-tag">C++</span><span class="tech-tag">OpenGL</span></div>
+            </div>
 
-<section id="research" class="section wrap" aria-labelledby="research-h">
-  <header class="section-head" data-reveal><h2 id="research-h">Research and publications</h2><p>Labelled by status, so published, submitted, ongoing and unpublished work are never mixed.</p></header>
-  
-<ul class="ledger" aria-label="Research by publication status">
-  <li data-reveal><span class="status is-submitted">Submitted</span><div><h3>Two manuscripts from the thesis</h3><p>Submitted to Q1 international journals and under peer review. I am the first author on one of them. Links and DOIs will follow acceptance.</p></div></li>
-  <li data-reveal><span class="status is-published">Published</span><div><h3>Mango leaf image dataset</h3><p>Open dataset on Zenodo with a DOI. This is a data release, not a peer-reviewed paper.</p></div><a class="link" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener">View record</a></li>
-  <li data-reveal><span class="status is-ongoing">Ongoing</span><div><h3>Biomedical image analysis</h3><p>Deep learning with CNNs and Vision Transformers for medical image classification at BRAC University. Details are confidential for now.</p></div></li>
-  <li data-reveal><span class="status">Unpublished</span><div><h3>Music genre clustering with a Beta-VAE</h3><p>Coursework comparing latent representations with K-Means, agglomerative clustering and DBSCAN.</p></div><a class="link" href="https://github.com/SHA-fayet/Music-Genre-Clustering-VAE" target="_blank" rel="noopener">View code</a></li>
-</ul>
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="600">
+                <i class="fas fa-water"></i>
+                <h3>Water Level Indicator</h3>
+                <p>Hardware automation project utilizing sensors to monitor and alert liquid levels in real-time with sub-200ms latency to prevent overflow.</p>
+                <div class="tags"><span class="tech-tag">IoT</span><span class="tech-tag">Hardware</span></div>
+            </div>
 
-<div class="study" id="thesis">
-  <div class="study-text">
-    <h3 data-reveal>From leaf to fruit: predicting mango variety and flavour early</h3>
-    <p class="measure" data-reveal>Leaves are available long before fruit. The thesis asks whether a photograph of one can identify the variety and indicate whether the fruit will be sweet or sour. Supervisor: Dr. Chowdhury Mofizur Rahman.</p>
-    <ol class="method" aria-label="Method" data-reveal>
-      <li><strong>Collect</strong><span>Leaf images, 11,200+ in the thesis experiments</span></li>
-      <li><strong>Prepare</strong><span>Preprocessing and morphological feature extraction with OpenCV</span></li>
-      <li><strong>Learn</strong><span>CNN, Vision Transformer and DenseNet trained as baselines</span></li>
-      <li><strong>Combine</strong><span>Triensemble prediction of variety and flavour</span></li>
-    </ol>
-    <table data-reveal>
-      <caption>Thesis results. The ensemble outperformed each individual baseline.</caption>
-      <thead><tr><th scope="col">Task</th><th scope="col">Predicts</th><th scope="col">Accuracy</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Multiclass</th><td>Mango variety</td><td class="num">97.57%</td></tr>
-        <tr><th scope="row">Binary</th><td>Sweet or sour</td><td class="num">99.00%</td></tr>
-      </tbody>
-    </table>
-  </div>
-  
-<figure class="specimen" data-lens="cnn" data-reveal>
-  <svg viewBox="40 0 340 540" role="img" aria-label="Illustration of a mango leaf overlaid with how each model in the ensemble reads it">
-    <defs><clipPath id="blade"><path d="M210 18 C262 62 338 160 336 270 C334 380 270 452 214 512 C160 456 86 384 84 272 C82 160 156 66 210 18 Z"/></clipPath></defs>
-    <path class="blade" d="M210 18 C262 62 338 160 336 270 C334 380 270 452 214 512 C160 456 86 384 84 272 C82 160 156 66 210 18 Z"/>
-    <g class="veins" fill="none"><path class="midrib" d="M214 538 C208 470 211 390 211 300 S211 110 210 20"/><path d="M211 124 Q 184.9 104 153 68.1"/><path d="M211 124 Q 237.1 104 269 68.1"/><path d="M211 184 Q 170.5 164 121 110.5"/><path d="M211 184 Q 251.5 164 301 110.5"/><path d="M211 246 Q 162.4 226 103 162.6"/><path d="M211 246 Q 259.6 226 319 162.6"/><path d="M211 308 Q 162.4 288 103 224.6"/><path d="M211 308 Q 259.6 288 319 224.6"/><path d="M211 370 Q 170.5 350 121 296.5"/><path d="M211 370 Q 251.5 350 301 296.5"/><path d="M211 430 Q 185.8 410 155 375.2"/><path d="M211 430 Q 236.2 410 267 375.2"/></g>
-    <g class="layer layer-cnn" clip-path="url(#blade)"><path d="M70 0V540M98 0V540M126 0V540M154 0V540M182 0V540M210 0V540M238 0V540M266 0V540M294 0V540M322 0V540M350 0V540M60 18H360M60 46H360M60 74H360M60 102H360M60 130H360M60 158H360M60 186H360M60 214H360M60 242H360M60 270H360M60 298H360M60 326H360M60 354H360M60 382H360M60 410H360M60 438H360M60 466H360M60 494H360"/><rect class="kernel" x="98" y="102" width="84" height="84"/></g>
-    <g class="layer layer-vit"><g clip-path="url(#blade)"><path d="M70 0V540M126 0V540M182 0V540M238 0V540M294 0V540M350 0V540M60 18H360M60 74H360M60 130H360M60 186H360M60 242H360M60 298H360M60 354H360M60 410H360M60 466H360"/><rect x="154" y="130" width="56" height="56" style="--i:0"/><rect x="210" y="186" width="56" height="56" style="--i:1"/><rect x="126" y="242" width="56" height="56" style="--i:2"/><rect x="238" y="270" width="56" height="56" style="--i:3"/><rect x="182" y="354" width="56" height="56" style="--i:4"/><rect x="210" y="74" width="56" height="56" style="--i:5"/></g></g>
-    <g class="layer layer-dense"><line x1="153" y1="68.1" x2="121" y2="110.5"/><line x1="153" y1="68.1" x2="301" y2="110.5"/><line x1="153" y1="68.1" x2="103" y2="162.6"/><line x1="153" y1="68.1" x2="319" y2="162.6"/><line x1="269" y1="68.1" x2="301" y2="110.5"/><line x1="269" y1="68.1" x2="103" y2="162.6"/><line x1="269" y1="68.1" x2="319" y2="162.6"/><line x1="269" y1="68.1" x2="103" y2="224.6"/><line x1="121" y1="110.5" x2="103" y2="162.6"/><line x1="121" y1="110.5" x2="319" y2="162.6"/><line x1="121" y1="110.5" x2="103" y2="224.6"/><line x1="121" y1="110.5" x2="319" y2="224.6"/><line x1="301" y1="110.5" x2="319" y2="162.6"/><line x1="301" y1="110.5" x2="103" y2="224.6"/><line x1="301" y1="110.5" x2="319" y2="224.6"/><line x1="301" y1="110.5" x2="121" y2="296.5"/><line x1="103" y1="162.6" x2="103" y2="224.6"/><line x1="103" y1="162.6" x2="319" y2="224.6"/><line x1="103" y1="162.6" x2="121" y2="296.5"/><line x1="103" y1="162.6" x2="301" y2="296.5"/><line x1="319" y1="162.6" x2="319" y2="224.6"/><line x1="319" y1="162.6" x2="121" y2="296.5"/><line x1="319" y1="162.6" x2="301" y2="296.5"/><line x1="319" y1="162.6" x2="155" y2="375.2"/><line x1="103" y1="224.6" x2="121" y2="296.5"/><line x1="103" y1="224.6" x2="301" y2="296.5"/><line x1="103" y1="224.6" x2="155" y2="375.2"/><line x1="103" y1="224.6" x2="267" y2="375.2"/><line x1="319" y1="224.6" x2="301" y2="296.5"/><line x1="319" y1="224.6" x2="155" y2="375.2"/><line x1="319" y1="224.6" x2="267" y2="375.2"/><line x1="121" y1="296.5" x2="155" y2="375.2"/><line x1="121" y1="296.5" x2="267" y2="375.2"/><line x1="301" y1="296.5" x2="267" y2="375.2"/><circle cx="153" cy="68.1" r="4"/><circle cx="269" cy="68.1" r="4"/><circle cx="121" cy="110.5" r="4"/><circle cx="301" cy="110.5" r="4"/><circle cx="103" cy="162.6" r="4"/><circle cx="319" cy="162.6" r="4"/><circle cx="103" cy="224.6" r="4"/><circle cx="319" cy="224.6" r="4"/><circle cx="121" cy="296.5" r="4"/><circle cx="301" cy="296.5" r="4"/><circle cx="155" cy="375.2" r="4"/><circle cx="267" cy="375.2" r="4"/></g>
-  </svg>
-  <div class="lenses" role="group" aria-label="Choose how the leaf is read">
-    <button type="button" data-lens="cnn" aria-pressed="true">CNN</button>
-    <button type="button" data-lens="vit" aria-pressed="false">ViT</button>
-    <button type="button" data-lens="dense" aria-pressed="false">DenseNet</button>
-  </div>
-  <figcaption id="lens-text" aria-live="polite">A convolutional network slides small filters across the leaf to pick up local texture and edges.</figcaption>
-</figure>
-</div>
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="700">
+                <i class="fas fa-cloud-sun-rain"></i>
+                <h3>Micro Climate Predictor</h3>
+                <p>Environmental sensing distributed network designed to log data and predict localized weather anomalies using embedded sensors with high local accuracy.</p>
+                <div class="tags"><span class="tech-tag">IoT</span><span class="tech-tag">Sensors</span></div>
+            </div>
 
-<div class="dataset" id="dataset" data-reveal>
-  <div>
-    <h3>The public dataset</h3>
-    <p>The public release is a smaller, curated set of 1,873 original images collected in Rajshahi District orchards, separate from the larger 11,200+ image set used in the thesis. Each image carries two labels: variety and flavour. Flavour labels came from consultation with local gardeners and agricultural officers.</p>
-    <dl class="facts">
-      <div><dt>Original images</dt><dd>1,873</dd></div>
-      <div><dt>Preprocessed images</dt><dd>1,759</dd></div>
-      <div><dt>Varieties</dt><dd>23</dd></div>
-      <div><dt>Licence</dt><dd>CC BY 4.0</dd></div>
-    </dl>
-    <p class="links"><a class="link" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener">Open on Zenodo</a><a class="link" href="https://doi.org/10.5281/zenodo.20390925" target="_blank" rel="noopener">DOI 10.5281/zenodo.20390925</a><button type="button" class="link" id="cite">Copy citation</button></p>
-    <p id="cite-text" class="cite">Prottasha, M. L., Haseen, F. T., Nahin, W., Chowdhury, M. S. M., Mehedi, M. H. K., Nasim, H. I., &amp; Rahman, C. M. (2026). <i>A dual-labeled mango leaf image dataset for varietal classification and flavor prediction</i> (Version v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20390925</p>
-  </div>
-  <div>
-    <ul class="varieties" aria-label="The 23 varieties"><li>Aamrupali</li><li class="sour">Asshina</li><li>BananaMango</li><li>Barifor</li><li>BaroMashi</li><li>BlackStone</li><li>Dudhkumor</li><li>Fazli</li><li>Guti</li><li>Haribhanga</li><li>Himsagar</li><li>Jalibandha</li><li>Kachamitha</li><li>Kathimon</li><li>Khirshapat</li><li>Lokna</li><li>Misridomdom</li><li>Nagra</li><li>Patra</li><li>Shendri</li><li>Shurjodim</li><li>Surmafajli</li><li>Totapuri</li></ul>
-    <p class="legend">Asshina is labelled sour. The other 22 are labelled sweet.</p>
-  </div>
-</div>
-</section>
+            <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="800">
+                <i class="fas fa-robot"></i>
+                <h3>Multi-Functional Bot</h3>
+                <p>A versatile autonomous robotics project engineered to perform tasks such as IR obstacle avoidance and line-following using microcontroller logic.</p>
+                <div class="tags"><span class="tech-tag">Arduino</span><span class="tech-tag">Robotics</span></div>
+            </div>
 
+        </div>
+    </section>
 
-<section id="education" class="section wrap" aria-labelledby="education-h">
-  <header class="section-head" data-reveal><h2 id="education-h">Education and milestones</h2></header>
-  
-<ol class="timeline">
-  <li data-reveal><span class="when">May 2026</span><div><h3>Open dataset published</h3><p class="org">Zenodo</p><p>Co-author and data collector of a dual-labelled mango leaf image dataset.</p></div></li>
-  <li data-reveal><span class="when">2025 – 2026</span><div><h3>Undergraduate thesis research</h3><p class="org">BRAC University</p><p>Computer Vision Framework for Early-Stage Mango Quality Prediction and Classification. Supervised by Dr. Chowdhury Mofizur Rahman.</p></div></li>
-  <li data-reveal><span class="when">2022 – 2026</span><div><h3>BSc in Computer Science and Engineering</h3><p class="org">BRAC University, Dhaka</p><p>Graduated with Distinction.</p></div></li>
-  <li data-reveal><span class="when">2020</span><div><h3>Higher Secondary Certificate</h3><p class="org">Notre Dame College, Dhaka</p><p>GPA 5.00 out of 5.00 (Golden A+). National Government Scholarship.</p></div></li>
-  <li data-reveal><span class="when">2018</span><div><h3>Secondary School Certificate</h3><p class="org">Chattogram Collegiate School</p><p>GPA 5.00 out of 5.00 (Golden A+). National Government Scholarship.</p></div></li>
-</ol>
-<h3 class="sub" id="achievements" data-reveal>Achievements</h3>
-<ul class="awards"><li data-reveal><h4>Graduated with Distinction</h4><p>BSc in CSE, BRAC University, 2026</p></li><li data-reveal><h4>National Government Scholarship, twice</h4><p>Ministry of Education, Bangladesh, for SSC and HSC results</p></li><li data-reveal><h4>Golden A+ in SSC and HSC</h4><p>GPA 5.00 out of 5.00 in both</p></li><li data-reveal><h4>Public research dataset</h4><p>Released on Zenodo under CC BY 4.0</p></li></ul>
-</section>
+    <section id="results">
+        <h2 class="section-title" data-aos="fade-up">By The Numbers</h2>
+        <div class="grid-3">
+            <div class="glass-card stat-box" data-aos="zoom-in" data-aos-delay="100">
+                <h2>8+</h2>
+                <p style="color: var(--text-muted); font-size: 1.2rem;">Major Projects Built</p>
+            </div>
+            <div class="glass-card stat-box" data-aos="zoom-in" data-aos-delay="200">
+                <h2>100%</h2>
+                <p style="color: var(--text-muted); font-size: 1.2rem;">Full Stack Capable</p>
+            </div>
+            <div class="glass-card stat-box" data-aos="zoom-in" data-aos-delay="300">
+                <h2>99%</h2>
+                <p style="color: var(--text-muted); font-size: 1.2rem;">AI Model <span style="color: #2ecc71; font-weight: bold;">Accuracy</span></p>
+            </div>
+        </div>
+    </section>
 
+    <section id="contact">
+        <div class="glass-card" style="text-align: center; max-width: 800px; margin: 0 auto;" data-aos="flip-down" data-aos-duration="1200">
+            <h2 style="font-size: 3rem; margin-bottom: 1rem; color: var(--text-main);">Let's <span style="color: var(--accent-2);">Connect</span></h2>
+            <p style="color: var(--text-muted); margin-bottom: 2.5rem; font-size: 1.2rem;">I am currently looking for software engineering roles and opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+            
+            <a href="mailto:shafayet.shadab@gmail.com" class="btn" style="font-size: 1.2rem;">Say Hello <i class="fas fa-paper-plane" style="margin-left: 10px;"></i></a>
+            
+            <div class="social-links">
+                <a href="https://github.com/SHA-fayet" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/shafayet-muhtasim-36574b301?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" target="_blank" title="Twitter/X"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
 
-<section id="contact" class="section wrap" aria-labelledby="contact-h">
-  <header class="section-head" data-reveal><h2 id="contact-h">Looking for a PhD student or engineer?</h2></header>
-  
-<div class="contact">
-  <div data-reveal>
-    <p class="lead">I am seeking a PhD position in computer vision and deep learning, and I welcome supervisors, collaborators and recruiters.</p>
-    <p class="mail"><a class="link" href="mailto:shafayet.shadab@gmail.com">shafayet.shadab@gmail.com</a><button type="button" class="link" id="copy-mail" data-mail="shafayet.shadab@gmail.com">Copy address</button></p>
-    <ul class="socials"><li><a class="social" href="https://github.com/SHA-fayet" target="_blank" rel="noopener">GitHub</a></li><li><a class="social" href="https://www.linkedin.com/in/shafayet-muhtasim-36574b301" target="_blank" rel="noopener">LinkedIn</a></li><li><a class="social" href="https://zenodo.org/records/20390925" target="_blank" rel="noopener">Zenodo</a></li><li><a class="social" href="mailto:shafayet.shadab@gmail.com">Email</a></li></ul>
-  </div>
-  <form id="form" action="https://formsubmit.co/shafayet.shadab@gmail.com" method="post" data-endpoint="https://formsubmit.co/ajax/shafayet.shadab@gmail.com" data-key="" data-mail="shafayet.shadab@gmail.com" data-reveal>
-    
-    <label>Name<input name="name" autocomplete="name" required maxlength="100"></label>
-    <label>Email<input name="email" type="email" autocomplete="email" required maxlength="150"></label>
-    <label>Message<textarea name="message" rows="5" required minlength="10" maxlength="3000"></textarea></label>
-    <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <input type="hidden" name="subject" value="Message from your portfolio">
-    <button class="btn" type="submit">Send message</button>
-    <p id="form-status" role="status"></p>
-  </form>
-</div>
-</section>
-</main>
-
-<footer class="wrap foot"><p>© <span id="year">2026</span> Mohammed Shafayet Muhtasim Chowdhury</p><a href="#home">Back to top</a></footer>
-<script src="assets/main.js" defer></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Animations set to trigger dynamically on scroll (up and down)
+        AOS.init({ 
+            once: false,      // Triggers every time you scroll past
+            mirror: true,     // Animates out when scrolling past
+            offset: 80, 
+            duration: 800,
+            easing: 'ease-out-cubic'
+        });
+    </script>
 </body>
 </html>
