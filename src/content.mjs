@@ -12,6 +12,9 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/shafayet-muhtasim-36574b301',
   scholar: '', // paste your Google Scholar profile URL and the link appears
   zenodo: 'https://zenodo.org/records/20390925',
+  // Optional but recommended: a free key from web3forms.com (enter your email there, the key arrives by email).
+  // With a key the contact form sends straight to your inbox with no activation step.
+  web3formsKey: '',
   doi: '10.5281/zenodo.20390925',
   resume: 'assets/Shafayet-Chowdhury-Resume.pdf',
   // Static hosting has no server, so the form posts to FormSubmit (formsubmit.co).
@@ -19,8 +22,14 @@ export const profile = {
 };
 
 export const hero = {
-  headline: 'I research how machines see, and build the software that puts it to use.',
-  intro: 'Computer Science and Engineering graduate of BRAC University, with Distinction, now seeking a PhD position in computer vision and deep learning. My thesis predicts mango variety and flavour from a leaf, long before there is fruit to taste.',
+  role: 'Software engineer and AI researcher',
+  lead: 'I research how machines see, and build the software that puts it to use.',
+  intro: 'I graduated with Distinction from BRAC University with a BSc in Computer Science and Engineering, and I am seeking a PhD position in computer vision and deep learning. My thesis predicts mango variety and flavour from a leaf, long before there is fruit to taste.',
+  facts: [
+    ['BRAC University', 'BSc in Computer Science and Engineering, graduated with Distinction'],
+    ['Under review', 'Two manuscripts at Q1 journals, first author on one'],
+    ['Open data', 'Mango leaf image dataset on Zenodo, CC BY 4.0'],
+  ],
 };
 
 export const about = {
@@ -107,7 +116,7 @@ export const varieties = ['Aamrupali','Asshina','BananaMango','Barifor','BaroMas
 export const timeline = [
   ['May 2026', 'Open dataset published', 'Zenodo', 'Co-author and data collector of a dual-labelled mango leaf image dataset.'],
   ['2025 – 2026', 'Undergraduate thesis research', 'BRAC University', 'Computer Vision Framework for Early-Stage Mango Quality Prediction and Classification. Supervised by Dr. Chowdhury Mofizur Rahman.'],
-  ['2022 – 2026', 'BSc in Computer Science and Engineering', 'BRAC University, Dhaka', 'Graduated with Distinction. CGPA 3.50 out of 4.00.'],
+  ['2022 – 2026', 'BSc in Computer Science and Engineering', 'BRAC University, Dhaka', 'Graduated with Distinction.'],
   ['2020', 'Higher Secondary Certificate', 'Notre Dame College, Dhaka', 'GPA 5.00 out of 5.00 (Golden A+). National Government Scholarship.'],
   ['2018', 'Secondary School Certificate', 'Chattogram Collegiate School', 'GPA 5.00 out of 5.00 (Golden A+). National Government Scholarship.'],
 ];
